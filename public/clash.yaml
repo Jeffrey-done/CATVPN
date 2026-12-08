@@ -3,178 +3,283 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: vless-2045040556
-  network: ws
+- name: 🇩🇪 德国 | DEU 5
+  server: 104.26.6.117
   port: 443
-  server: 104.26.13.31
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
   type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: AU-CLEAN-200
-  type: vless
-  server: 202.166.187.132
-  port: 443
-  uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   tls: true
-  servername: f.yoptybla.ru
-  fingerprint: chrome
+  packet-encoding: xudp
+  servername: senflarelink-node-s5t61x.pages.dev
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: f.yoptybla.ru
-- name: vless-2066166681
+      Host: senflarelink-node-s5t61x.pages.dev
+  udp: true
+- name: vless-1959048520
   network: ws
   port: 443
-  server: 185.18.250.2
-  servername: worker3.wewotes286.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5c9e3f77-5bde-4732-af3c-6a5d3ecee37a
-- name: vless-2074021302
-  network: ws
-  port: 2052
-  server: 104.17.3.81
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-1853491092
-  network: ws
-  port: 443
-  server: 172.64.144.198
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-- name: vless-1835078685
-  network: ws
-  port: 8080
-  server: 104.20.28.74
-  type: vless
-  udp: true
-  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
-- name: vless-2047945451
-  network: ws
-  port: 2096
-  server: 104.17.169.7
-  servername: alphefedo7865.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2095954715
-  network: ws
-  port: 443
-  server: 172.66.44.78
-  servername: 14f7f5f0.mrbl69black.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
-- name: vless-2113276021
-  network: ws
-  port: 8080
-  server: 104.26.12.31
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2074401733
-  network: ws
-  port: 443
-  server: 46.202.30.193
-  servername: worker3.tacemor185.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
-- name: vless-2045042555
-  network: ws
-  port: 443
-  server: 172.67.66.177
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2046916807
-  network: ws
-  port: 443
-  server: 31.43.179.0
-  servername: worker3.xomoh98816.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1bc29b34-0a7d-4252-97bb-1cc3514e7d42
-- name: vless-2095954887
-  network: ws
-  port: 443
-  server: 172.67.195.79
-  servername: wallweb-4ez.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-- name: vless-2111383926
-  network: ws
-  port: 443
-  server: upload.plumstatic.com
-  servername: upload.plumstatic.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-- name: vless-2123239221
-  network: ws
-  port: 8443
-  server: 104.26.13.106
-  servername: proxytunnel-5fg.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-1947014531
-  network: ws
-  port: 443
-  server: 104.18.40.171
-  servername: wallweb-boi.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8895be79-9817-4011-b81a-14a35a3d328e
-- name: vless-1963972088
-  network: ws
-  port: 443
-  server: 104.27.0.1
+  server: 172.64.152.19
   servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2111148363
+- name: '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
+  type: vless
+  server: 104.18.40.100
+  port: 443
+  uuid: d342d11e-d224-4463-b982-532309285094
+  tls: true
+  sni: ccc.010304.xyz
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /fp?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: ccc.010304.xyz
+- alterId: 0
+  cipher: auto
+  name: vmess-1854107786
+  network: ws
+  port: 443
+  server: 104.17.136.198
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2083718464
+  network: ws
+  port: 443
+  server: 104.16.106.32
+  servername: worker3.notoj58234.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
+- name: vless-2105432223
+  network: ws
+  port: 443
+  server: 23.227.38.74
+  servername: w893x0ww2xv6w.7lhe8hsggq.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: ffbeec7a-1651-4c66-9805-9ae1458a12b4
+- alterId: 0
+  cipher: auto
+  name: vmess-1833713781
+  network: ws
+  port: 443
+  server: 172.64.229.21
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: ProxyRift 1137
+  type: vless
+  server: 104.16.10.185
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: vless-2108104595
   network: ws
   port: 8080
-  server: 104.17.21.111
+  server: 104.16.149.244
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: ProxyRift 1999
+- name: vless-1853476976
+  network: ws
+  port: 443
+  server: 104.16.10.185
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: ProxyRift 1870
+  type: vless
+  server: 104.17.21.111
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.17.21.111
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1953
+  type: vless
+  server: 104.16.149.244
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.16.149.244
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-1827151905
+  network: ws
+  port: 443
+  server: 104.16.10.135
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1853352965
+  network: ws
+  port: 8080
+  server: 104.20.28.74
+  type: vless
+  udp: true
+  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
+- name: VMESS-3159ms-305
+  server: 141.193.213.20
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+  udp: true
+- name: 🇺🇸US_124_2@123
+  server: 172.67.190.164
+  type: vmess
+  country: 🇺🇸US
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: guanwang.awsno.com
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      HOST: guanwang.awsno.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922833
+  network: ws
+  port: 443
+  server: 104.24.0.1
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922859
+  network: ws
+  port: 8443
+  server: 188.114.97.6
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: ProxyRift 1184
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US 🇺🇸 | @Raydikalx | 1C78FA
+  server: 8.6.112.86
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-2074061421
+  network: ws
+  port: 443
+  server: 154.197.64.252
+  servername: worker3.keribe1542.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39131eb6-88da-481d-8a38-bae3ecbbda7e
+- name: vless-2078554950
+  network: ws
+  port: 443
+  server: 188.114.99.137
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: ProxyRift 1191
+  type: vmess
+  server: 104.18.0.1
+  port: 8443
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 1756
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -189,365 +294,8 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: vless-2045032565
-  network: ws
-  port: 443
-  server: 104.18.20.69
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2123239189
-  network: ws
-  port: 443
-  server: 104.19.34.37
-  servername: proxytunnel-btp.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2045031561
-  network: ws
-  port: 443
-  server: 104.26.12.54
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2095358027
-  network: ws
-  port: 8443
-  server: 104.25.193.8
-  servername: party-5cn.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d4733e5a-5850-4523-942e-f28f82ebf4a9
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: vless-1829720999
-  network: ws
-  port: 443
-  server: 104.16.10.56
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: trojan-2013005432
-  password: pH[]S[Bh:_:D6T4k
-  port: 443
-  server: 104.19.45.195
-  skip-cert-verify: true
-  sni: azadnet-692.pages.dev
-  type: trojan
-  udp: true
-- name: vless-2045029562
-  network: ws
-  port: 443
-  server: 104.18.37.228
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2045030560
-  network: ws
-  port: 443
-  server: 188.114.99.0
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2045032562
-  network: ws
-  port: 443
-  server: 104.26.13.54
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2049223767
-  network: ws
-  port: 443
-  server: 154.197.64.252
-  servername: worker3.hemip3575.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-- name: vless-2102789765
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.coxiy35895.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 93cc7931-1c48-4377-a341-6f28e7e58d64
-- name: vless-2111963139
-  network: ws
-  port: 8080
-  server: 172.67.68.157
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-1926288592
-  network: ws
-  port: 2096
-  server: 190.93.244.166
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-- name: vless-2111383930
-  network: ws
-  port: 443
-  server: s3.plumstatic.com
-  servername: s3.plumstatic.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-- name: vless-1827151787
-  network: ws
-  port: 443
-  server: 104.17.50.53
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1827151795
-  network: ws
-  port: 443
-  server: 104.16.10.22
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1879070126
-  network: ws
-  port: 80
-  server: 104.20.28.233
-  type: vless
-  udp: true
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-- name: vless-2078922909
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: vp19.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- alterId: 0
-  cipher: auto
-  name: vmess-2104890644
-  network: ws
-  port: 8443
-  server: 172.64.147.239
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- name: vless-2111383938
-  network: ws
-  port: 443
-  server: blob.plumstatic.com
-  servername: blob.plumstatic.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-- name: vless-2123239198
-  network: ws
-  port: 2087
-  server: 162.159.236.107
-  servername: proxytunnel-7lu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2066778717
-  password: 6yzcGxLalx0T
-  port: 443
-  server: 108.181.88.2
-  type: ss
-  udp: true
-- name: vless-1828374560
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: tn1r.eu.cc
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-- name: vless-1848100138
-  network: ws
-  port: 443
-  server: 104.21.70.21
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1854335913
-  network: ws
-  port: 443
-  server: 104.16.10.104
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1959307743
-  network: ws
-  port: 2096
-  server: 104.25.0.1
-  servername: rainfall0705.cc.cd
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-- name: vless-1984990538
-  network: ws
-  port: 443
-  server: 172.67.172.155
-  servername: oooyo.bi8bo.cyou
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3de5a94c-aadc-4e40-ba1a-7d4b6545f8a3
-- name: vless-2077565816
-  network: ws
-  port: 2052
-  server: 104.17.0.1
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2090016132
-  network: ws
-  port: 8080
-  server: 104.18.32.47
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2123239178
-  network: ws
-  port: 2087
-  server: 104.19.42.223
-  servername: proxytunnel-dlc.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2086199040
-  network: ws
-  port: 8080
-  server: 170.114.46.6
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-1828654076
-  network: ws
-  port: 443
-  server: 104.21.70.228
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1853491997
-  network: ws
-  port: 443
-  server: 104.16.10.63
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- alterId: 0
-  cipher: auto
-  name: vmess-1868031369
-  network: ws
-  port: 443
-  server: cf.090227.xyz
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2117128081
-  network: ws
-  port: 8080
-  server: 188.114.96.6
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2123239219
-  network: ws
-  port: 2096
-  server: 104.17.111.164
-  servername: proxytunnel-5h3.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: US 🇺🇸 | @Raydikalx | 30B1A5
-  server: 104.17.145.145
+- name: US 🇺🇸 | @Raydikalx | C7C3F2
+  server: 172.64.150.205
   port: 2083
   type: vless
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
@@ -560,156 +308,292 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: vless-1827152273
-  network: ws
-  port: 443
-  server: 162.159.254.3
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1831070275
-  network: ws
-  port: 2083
-  server: 104.17.148.111
-  servername: vpn-1fj.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-- name: vless-1835104654
-  network: ws
-  port: 8080
-  server: 172.66.158.115
-  type: vless
-  udp: true
-  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
-- name: vless-1853476062
-  network: ws
-  port: 443
-  server: 172.67.217.240
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2021763220
-  network: ws
-  port: 443
-  server: 104.21.71.249
-  servername: oooyo.bi8bo.cyou
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3de5a94c-aadc-4e40-ba1a-7d4b6545f8a3
-- name: vless-2045033560
-  network: ws
-  port: 443
-  server: 172.67.75.172
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2072392308
+- alterId: 0
+  cipher: auto
+  name: vmess-1827159661
   network: ws
   port: 8443
-  server: 104.16.250.250
-  servername: worker3.hemip3575.workers.dev
+  server: 104.21.91.53
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
   tls: true
-  type: vless
-  udp: true
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-- alterId: 0
-  cipher: auto
-  name: vmess-2074248073
-  network: websocket
-  port: 80
-  server: 104.26.14.137
   type: vmess
   udp: true
-  uuid: 43dcdce1-3cea-4193-bc8d-90b92071d779
-- name: vless-2105386980
-  network: ws
-  port: 443
-  server: 188.114.96.6
-  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
-- name: ProxyRift 1848
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
-  servername: aisplay.ais.co.th
-  network: ws
-  ws-opts:
-    path: /atm
-    headers:
-      Host: d3saayob5cvi7l.cloudfront.net
-- name: US 🇺🇸 | @Raydikalx | 0FB8B2
-  server: 104.21.76.96
-  port: 443
-  type: vless
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  udp: true
-  tls: true
-  servername: sync.2ml.bid
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-direct
-- name: vless-1827151926
-  network: ws
-  port: 443
-  server: 172.67.156.147
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1996111821
-  network: ws
-  port: 2053
-  server: 162.159.130.234
-  servername: vp11.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
 - alterId: 0
   cipher: auto
-  name: vmess-2078922898
+  name: vmess-1994734443
+  network: ws
+  port: 443
+  server: 172.64.145.93
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- name: vless-2062872644
+  network: ws
+  port: 443
+  server: 154.197.64.252
+  servername: worker3.haleya4394.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9abde8-3909-4705-9408-a445af4143cc
+- name: ProxyRift 1188
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 1197
+  type: vless
+  server: 104.26.13.54
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 104.26.13.54
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1826
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 8.6.112.86
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1950
+  type: vless
+  server: 172.64.155.209
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 172.64.155.209
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 979
+  type: vless
+  server: 90.98.49.101
+  port: 443
+  udp: true
+  uuid: 304c5811-2287-4099-bd6a-221fba76ad08
+  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
+  tls: true
+  servername: office.net
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: naltzavik.global.ssl.fastly.net
+    mode: auto
+- name: vless-2118235935
+  network: ws
+  port: 8080
+  server: 188.114.96.6
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-1949090358
+  network: ws
+  port: 2052
+  server: 104.21.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- alterId: 0
+  cipher: auto
+  name: vmess-2078451584
   network: ws
   port: 80
-  server: 104.17.0.1
+  server: 104.18.37.116
   type: vmess
   udp: true
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2095954902
+- name: vless-2078922825
   network: ws
   port: 443
-  server: 172.67.178.143
-  servername: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
+  server: 104.26.0.1
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
-- name: VLESS-3994ms-190
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: ProxyRift 561
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: safari
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇺🇸US_115_2@114
+  server: 199.181.197.1
+  type: vmess
+  country: 🇺🇸US
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: guanwang.awsno.com
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      HOST: guanwang.awsno.com
+- name: vless-1827152216
+  network: ws
+  port: 443
+  server: 104.16.10.48
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-1827157214
+  network: ws
+  port: 443
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- name: vless-1848100138
+  network: ws
+  port: 443
+  server: 104.21.70.21
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: ProxyRift 1138
+  type: vless
+  server: 172.67.217.240
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1325
+  type: vless
+  server: 188.114.96.6
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 188.114.96.6
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: US 🇺🇸 | @Raydikalx | 931A2E
+  server: 199.181.197.1
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: vless-1827152240
+  network: ws
+  port: 443
+  server: 104.19.33.237
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1897614124
+  network: ws
+  port: 443
+  server: 104.24.0.1
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-2113222071
+  network: ws
+  port: 8080
+  server: 104.16.118.43
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: VLESS-3147ms-304
+  server: 104.24.0.1
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  udp: true
+- name: VLESS-6495ms-331
   server: 170.114.52.2
   port: 443
   type: vless
@@ -723,7 +607,7 @@ proxies:
     headers:
       Host: matrix.phonicsindia.mobi
   udp: true
-- name: CA 🇨🇦 | @Raydikalx | 4EF59A
+- name: '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 08F09E'
   server: 188.114.98.0
   port: 443
   type: vless
@@ -733,111 +617,204 @@ proxies:
   servername: farsnewsir.pages.dev
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
       Host: farsnewsir.pages.dev
-- name: vless-1831074080
+- type: vless
+  name: youtube@资源分享师_65
+  server: 104.18.35.158
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /user/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- type: vless
+  name: youtube@资源分享师_67
+  server: 104.18.39.50
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /channel/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2066778717
+  password: 6yzcGxLalx0T
+  port: 443
+  server: 108.181.88.2
+  type: ss
+  udp: true
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: vless-2074081050
   network: ws
   port: 443
-  server: 104.18.33.141
-  servername: kclx.eu.org
+  server: 170.114.52.2
+  servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
-- name: vless-1963972823
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+- name: ProxyRift 896
+  type: vless
+  server: 104.17.21.111
+  port: 2095
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  servername: render.com
+  network: httpupgrade
+  httpupgrade-opts:
+    host: xn--alspeedtest.net.onlinewebsite24.ir
+- type: vless
+  name: youtube@资源分享师_280
+  server: n7.20260926-0x.ccwu.cc
+  port: 443
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  udp: true
+  tls: true
+  servername: n7.20260926-0x.ccwu.cc
+  sni: n7.20260926-0x.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
   network: ws
-  port: 2083
-  server: 104.17.132.208
-  servername: alphefedo7865.pages.dev
-  skip-cert-verify: false
-  tls: true
+  ws-opts:
+    path: /m8KeSXMiVCuEBVozMsGN766ZWk
+    headers:
+      Host: n7.20260926-0x.ccwu.cc
+    v2ray-http-upgrade: true
+- name: ProxyRift 1036
   type: vless
+  server: 104.16.10.48
+  port: 443
   udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2077966426
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
   network: ws
-  port: 2053
-  server: 172.67.204.145
-  servername: proxy-1cu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-- name: vless-2118724916
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: vless-2129395268
   network: ws
   port: 443
-  server: 185.18.250.2
-  servername: worker3.cidayo573832.workers.dev
+  server: 188.114.98.0
+  servername: cloudzy.tvbs747.eu.cc
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
-- name: vless-2123239229
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+- name: CA-CLEAN-281
+  type: trojan
+  server: 135.84.79.80
+  port: 443
+  password: dns68
+  sni: trojan.putata.us.kg
+- type: vless
+  name: youtube@资源分享师_68
+  server: 104.18.35.32
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /detail/player/series/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: vless-1853476971
   network: ws
   port: 443
-  server: 104.25.245.161
-  servername: proxytunnel-aq4.pages.dev
+  server: 188.114.98.0
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1831073309
+  network: ws
+  port: 8080
+  server: 104.18.26.94
+  type: vless
+  udp: true
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
 - alterId: 0
   cipher: auto
-  name: vmess-1827159661
+  name: vmess-2015427246
   network: ws
   port: 8443
-  server: 104.21.91.53
-  servername: v2ray1.dozapp.xyz
+  server: 141.193.213.21
+  servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- name: vless-2045029569
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+- alterId: 0
+  cipher: auto
+  name: vmess-2052898471
+  network: ws
+  port: 8443
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+- name: vless-2080334975
   network: ws
   port: 443
-  server: 8.6.112.86
-  servername: 9t94roac1ew8n93sdrq.pages.dev
+  server: 104.16.72.189
+  servername: ai-duet-3.arianzagrosmachine.workers.dev
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2072997695
+  uuid: 599ffc06-2d62-40ab-af6d-4875d93c4965
+- name: vless-2083717607
   network: ws
-  port: 443
-  server: 104.17.147.22
-  servername: wallweb7.pages.dev
+  port: 2096
+  server: 162.159.135.234
+  servername: vp8.1145678.xyz
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
-- name: vless-2077966561
-  network: ws
-  port: 2053
-  server: 104.17.112.90
-  servername: vpn-1fj.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-- name: vless-2121514005
-  network: ws
-  port: 443
-  server: 104.18.32.1
-  servername: vless.kingdudu.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
 - name: vless-2111963135
   network: ws
   port: 8080
@@ -845,737 +822,125 @@ proxies:
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-1827151453
-  network: ws
-  port: 2052
-  server: 172.64.229.129
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: trojan-2025723273
-  password: '123456'
-  port: 2096
-  server: 104.17.234.157
-  skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-  type: trojan
-  udp: true
-- name: vless-2044841941
-  network: ws
-  port: 2052
-  server: 172.67.146.84
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- alterId: 0
-  cipher: auto
-  name: vmess-2047547561
-  network: ws
-  port: 80
-  server: 188.114.99.137
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2065499182
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  servername: worker3.kawad96201.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
-- name: vless-2077966572
-  network: ws
-  port: 2096
-  server: 104.20.30.179
-  servername: ahmad99hoseini.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2112052621
-  network: ws
-  port: 8080
-  server: 199.181.197.1
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | F135D5
-  server: 104.20.0.89
-  port: 2053
-  type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
-    headers:
-      Host: farsnewsir.pages.dev
-- name: US 🇺🇸 | @Raydikalx | 835B2A
-  server: 172.67.207.3
-  port: 2087
-  type: vless
-  uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-  udp: true
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /945746c7d0
-    host: demsnp.welnax.ir
-- name: vless-1827975852
-  network: ws
-  port: 443
-  server: 104.27.124.133
-  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-- name: vless-2049226769
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.fivon81984.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
-- name: vless-2072502706
-  network: ws
-  port: 2053
-  server: 104.16.244.34
-  servername: cffq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-- name: vless-2076883001
-  network: ws
-  port: 2052
-  server: 104.18.0.1
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2123239248
-  network: ws
-  port: 2096
-  server: 104.17.168.121
-  servername: proxytunnel-dc5.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239261
-  network: ws
-  port: 443
-  server: 172.67.156.228
-  servername: proxytunnel-46z.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- alterId: 0
-  cipher: auto
-  name: vmess-1854107773
-  network: ws
-  port: 80
-  server: 104.21.7.133
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-1967725974
-  network: ws
-  port: 443
-  server: 104.20.45.141
-  servername: razk50e1uvss.amirhoseyn-meshki.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-7e7818beb9aa
-- name: vless-2115050082
-  network: ws
-  port: 2083
-  server: 162.159.152.118
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-- name: vless-2120588662
-  network: ws
-  port: 443
-  server: files.plumstatic.com
-  servername: files.plumstatic.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-- name: vless-2123239207
-  network: ws
-  port: 2083
-  server: 104.18.33.6
-  servername: proxytunnel-1uq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-1939846037
-  network: ws
-  port: 2083
-  server: 104.17.31.208
-  servername: pol.netvia.ir
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3bcbd7ef-e05b-4745-a1de-5ecf98dd2fb6
-- alterId: 0
-  cipher: auto
-  name: vmess-1952992200
-  network: ws
-  port: 8443
-  server: 188.114.97.3
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- name: vless-2077966374
-  network: ws
-  port: 8443
-  server: 172.67.177.146
-  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
-- name: vless-2112507645
-  network: ws
-  port: 443
-  server: static.plumstatic.com
-  servername: static.plumstatic.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-- name: ProxyRift 1829
-  type: vless
-  server: 188.114.99.137
-  port: 80
-  udp: true
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  servername: 188.114.99.137
-  network: ws
-  ws-opts:
-    headers:
-      Host: sg2.encryzon.com
-- name: vless-2123239180
-  network: ws
-  port: 443
-  server: 172.67.163.54
-  servername: proxytunnel-2sf.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-1828139051
-  network: ws
-  port: 2053
-  server: 172.66.1.12
-  servername: vp21.cc.cd
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-- alterId: 0
-  cipher: auto
-  name: vmess-1854107784
-  network: ws
-  port: 80
-  server: 104.17.147.222
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: trojan-2059965627
-  password: zhs000666
-  port: 443
-  server: 104.17.22.231
-  skip-cert-verify: true
-  sni: 666-4sd.pages.dev
-  type: trojan
-  udp: true
-- name: vless-2066166687
-  network: ws
-  port: 443
-  server: 8.39.125.64
-  servername: ahmad99hoseini.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2074057728
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.fonep7558.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 68a0181c-8264-4e10-bccc-a4771036ad44
-- name: vless-2078554950
-  network: ws
-  port: 443
-  server: 188.114.99.137
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2095954857
-  network: ws
-  port: 2087
-  server: 172.67.163.79
-  servername: ahmad99hoseini.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2123239195
-  network: ws
-  port: 2053
-  server: 104.18.42.221
-  servername: proxytunnel-1th.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2111148360
-  network: ws
-  port: 8080
-  server: 104.16.6.70
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2123239186
-  network: ws
-  port: 2096
-  server: 104.18.45.247
-  servername: proxytunnel-1th.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: CA 🇨🇦 | @Raydikalx | 31F939
-  server: 188.114.98.0
-  port: 443
-  type: vless
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  servername: farsnewsir.pages.dev
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: farsnewsir.pages.dev
-- name: vless-1853331605
-  network: ws
-  port: 443
-  server: 104.18.37.127
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1946593174
-  network: ws
-  port: 2096
-  server: 162.159.130.234
-  servername: vp8.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: vless-1966506648
-  network: ws
-  port: 443
-  server: 162.159.130.234
-  servername: vp19.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: vless-1969498315
-  network: ws
-  port: 443
-  server: epam.com
-  servername: wallweb6.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-- name: vless-2045033559
-  network: ws
-  port: 443
-  server: 104.26.12.31
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2063346571
-  network: ws
-  port: 2087
-  server: 162.159.130.234
-  servername: vp3.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: vless-2071205581
-  network: ws
-  port: 8443
-  server: 162.159.130.234
-  servername: vp17.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: vless-2077967194
-  network: ws
-  port: 2096
-  server: 172.66.45.42
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-- name: vless-2123239240
-  network: ws
-  port: 2053
-  server: 104.18.42.72
-  servername: proxytunnel-dm7.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239266
-  network: ws
-  port: 2053
-  server: 172.64.229.240
-  servername: proxytunnel-dm7.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: ProxyRift 1905
-  type: vless
-  server: 104.20.6.134
-  port: 8080
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  encryption: none
-  servername: 104.20.6.134
-  client-fingerprint: chrome
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-- name: vless-2123239187
-  network: ws
-  port: 8443
-  server: 172.64.153.88
-  servername: proxytunnel-4f0.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: 🇸🇬[www.v2nodes.com] vless-SG-8...
-  network: ws
-  port: 443
-  server: 162.159.152.4
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  ws-opts:
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-    path: /fp=chrome
-- name: CA 🇨🇦 | @Raydikalx | 840CB2
-  server: 188.114.98.0
-  port: 443
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  servername: content.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: content.plumstatic.com
-- name: vless-1831066541
-  network: ws
-  port: 443
-  server: 104.16.10.9
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1856790263
-  network: ws
-  port: 443
-  server: 172.66.47.45
-  servername: ezaccess-project-f62c30.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-- name: vless-1863468525
-  network: ws
-  port: 443
-  server: 104.19.33.25
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2008695906
-  network: ws
-  port: 443
-  server: 104.17.0.1
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2046916781
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  servername: worker3.cexewob845.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eac64826-e281-49c2-88bf-cd0078675b09
-- name: vless-2049233766
-  network: ws
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.hemip3575.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-- name: vless-2072996690
-  network: ws
-  port: 443
-  server: 172.66.169.34
-  servername: tn1r.eu.cc
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-- name: vless-2077966450
-  network: ws
-  port: 2096
-  server: 103.116.7.220
-  servername: proxy-34l.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-- name: vless-2120326293
-  network: ws
-  port: 443
-  server: 172.67.143.104
-  servername: wallweb-285c.acq.lat
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 285c39ff-a58f-4bd3-b7c7-c1da44396081
-- name: vless-2121152529
-  network: ws
-  port: 443
-  server: 104.21.74.169
-  servername: net-v.bitfabric.cam
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
-- name: vless-2123225888
-  network: ws
-  port: 2083
-  server: 172.64.150.13
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-- name: vless-2123239250
-  network: ws
-  port: 8443
-  server: 104.17.176.216
-  servername: proxytunnel-exu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: ProxyRift 1144
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  udp: true
-  uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
-  encryption: none
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  network: xhttp
-  xhttp-opts:
-    path: /945746c7d0
-    mode: auto
-- name: ProxyRift 1426
-  type: vless
-  server: 104.17.21.111
-  port: 2095
-  udp: true
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  encryption: none
-  servername: render.com
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    host: xn--alspeedtest.net.onlinewebsite24.ir
-- name: ProxyRift 1864
-  type: vless
-  server: support.zoom.us
-  port: 80
-  udp: true
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  servername: support.zoom.us
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: ProxyRift 2000
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: vless-2106477551
+- name: vless-2096253334
   network: ws
   port: 8080
   server: 8.6.112.86
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  server: 188.114.99.137
+- name: ProxyRift 982
+  type: vless
+  server: 90.98.1.23
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: US 🇺🇸 | @Raydikalx | 2B8F27
-  server: 172.64.145.93
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
   udp: true
+  uuid: 304c5811-2287-4099-bd6a-221fba76ad08
+  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
   tls: true
-  servername: guanwang.awsno.com
+  servername: office.net
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: tormqazil.global.ssl.fastly.net
+    mode: auto
+- name: ProxyRift 1200
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 188.114.98.0
+  client-fingerprint: chrome
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: guanwang.awsno.com
+      Host: free.nadun.store
+- name: ProxyRift 1813
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  udp: true
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  servername: 104.17.3.81
+  network: ws
+  ws-opts:
+    path: /worryfree
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 🇩🇪DE_16|2.7MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: vless-1863476159
+  network: ws
+  port: 443
+  server: 104.21.6.186
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1992196513
+  network: ws
+  port: 443
+  server: 162.159.130.234
+  servername: vp5.1145678.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+- name: vless-1999605519
+  network: ws
+  port: 443
+  server: 188.114.97.3
+  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
+- alterId: 0
+  cipher: auto
+  name: vmess-2077392597
+  network: ws
+  port: 443
+  server: 104.26.0.1
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922810
+  network: ws
+  port: 443
+  server: 104.27.0.1
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- name: vless-2086199040
+  network: ws
+  port: 8080
+  server: 170.114.46.6
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - name: US 🇺🇸 | @Raydikalx | E75AED
   server: 104.18.53.172
   port: 8443
@@ -1588,348 +953,27 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: v3-direct
-- name: vless-1929068625
-  network: ws
-  port: 8080
-  server: support.zoom.us
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2058978404
-  network: ws
-  port: 8443
-  server: 104.16.242.124
-  servername: worker3.paneger955.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b
-- name: vless-2067165542
-  network: ws
+- name: US 🇺🇸 | @Raydikalx | 952B1E
+  server: 104.18.42.163
   port: 443
-  server: 185.18.250.2
-  servername: worker3.cexop17836.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-- name: vless-2096253330
-  network: ws
-  port: 8080
-  server: 104.24.197.20
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2116291397
-  network: ws
-  port: 2083
-  server: 104.24.9.103
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-- name: vless-1828654071
-  network: ws
-  port: 443
-  server: 104.24.31.89
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1828654080
-  network: ws
-  port: 2087
-  server: 104.21.74.214
-  servername: levikoconfig.levikogjgfdd.ir
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-- name: vless-1831076395
-  network: ws
-  port: 443
-  server: 104.19.48.107
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1835103663
-  network: ws
-  port: 443
-  server: 172.64.156.230
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-- name: vless-1853476976
-  network: ws
-  port: 443
-  server: 104.16.10.185
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1956781259
-  network: ws
-  port: 2052
-  server: 104.25.0.1
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2039464983
-  network: ws
-  port: 80
-  server: 104.17.3.81
-  type: vless
-  udp: true
-  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
-- name: vless-2074404508
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.vefibe8662.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d4079b66-b186-4725-b399-97a2ca46ed8f
-- alterId: 0
-  cipher: auto
-  name: vmess-2078451584
-  network: ws
-  port: 80
-  server: 104.18.37.116
   type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- alterId: 0
-  cipher: auto
-  name: vmess-2078922833
-  network: ws
-  port: 443
-  server: 104.24.0.1
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2078998851
-  network: ws
-  port: 443
-  server: 172.64.147.22
-  servername: working.prodarsalan808.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13682b28-a4d6-409b-95d3-d703b87e5111
-- name: vless-2087533312
-  network: ws
-  port: 443
-  server: 104.21.69.31
-  servername: 0czr0xeduuns.klzgveeoumws.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-9e1ac30cd7dd
-- name: vless-2113276034
-  network: ws
-  port: 8080
-  server: 104.20.5.134
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2123239213
-  network: ws
-  port: 2087
-  server: 104.17.138.39
-  servername: proxytunnel-79o.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239274
-  network: ws
-  port: 2096
-  server: 104.19.146.139
-  servername: proxytunnel-4nv.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: 🇺🇸US_120_2@119
-  server: 172.64.145.93
-  type: vmess
-  country: 🇺🇸US
-  port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  http-opts: {}
-  h2-opts: {}
+  udp: true
   tls: true
-  skip-cert-verify: true
+  servername: guanwang.awsno.com
+  network: ws
   ws-opts:
     path: /hls/cctv5phd.m3u8
     headers:
-      HOST: guanwang.awsno.com
-- name: vless-2072996752
-  network: ws
-  port: 443
-  server: 172.67.174.198
-  servername: putak.wopexiv687.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-- name: vless-2076882998
-  network: ws
-  port: 2052
-  server: 188.114.97.3
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+      Host: guanwang.awsno.com
 - alterId: 0
   cipher: auto
-  name: vmess-2077392591
+  name: vmess-1952992192
   network: ws
   port: 8443
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- name: vless-2079223028
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
-- name: trojan-2114762799
-  password: 170066c89ef8335b
-  port: 443
-  server: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-  skip-cert-verify: false
-  sni: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
-  type: trojan
-  udp: true
-- name: vless-2123239204
-  network: ws
-  port: 443
-  server: 172.64.151.152
-  servername: proxytunnel-66c.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: ProxyRift 897
-  type: vless
-  server: icook.tw
-  port: 8080
-  udp: true
-  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
-  servername: icook.tw
-  network: ws
-  ws-opts:
-    headers:
-      Host: 23g-lively-resonance-96b9hsf.msc633k2.workers.dev
-- name: ProxyRift 030
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  tls: true
-  servername: farsnewsir.pages.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: farsnewsir.pages.dev
-- name: vless-2123239217
-  network: ws
-  port: 443
-  server: 104.17.189.25
-  servername: proxytunnel-2ev.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: 🇺🇸US_119_2@118
-  server: 199.181.197.1
-  type: vmess
-  country: 🇺🇸US
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      HOST: guanwang.awsno.com
-- name: vless-1828032675
-  network: ws
-  port: 443
-  server: 8.6.112.242
-  servername: parsa-panel-dy55x.railway1385-2a46.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64726966-0000-4000-8000-740000000000
-- name: vless-1853969345
-  network: ws
-  port: 443
-  server: 104.16.10.2
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- alterId: 0
-  cipher: auto
-  name: vmess-1961366609
-  network: ws
-  port: 8443
-  server: 104.16.0.1
+  server: 104.26.0.1
   servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
   tls: true
@@ -1948,128 +992,647 @@ proxies:
   type: vmess
   udp: true
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-- alterId: 0
-  cipher: auto
-  name: vmess-2030844636
+- name: vless-2089232085
+  network: ws
+  port: 8080
+  server: 104.18.41.190
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: ProxyRift 337
+  type: http
+  server: 199.21.78.35
+  port: 3128
+- name: ProxyRift 1032
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: youtube@资源分享师_290
+  server: e1.dd-02.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  udp: true
+  tls: true
+  servername: e1.dd-02.ccwu.cc
+  sni: e1.dd-02.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /KLERC0A9j2LhhX7
+    headers:
+      Host: e1.dd-02.ccwu.cc
+    v2ray-http-upgrade: true
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 172.67.154.175
+  port: 2083
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /student/test/blog/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: vless-1827151453
+  network: ws
+  port: 2052
+  server: 172.64.229.129
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-1828654076
   network: ws
   port: 443
-  server: 104.21.80.180
+  server: 104.21.70.228
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1942062249
+  network: ws
+  port: 8080
+  server: 104.18.27.94
+  type: vless
+  udp: true
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+- name: vless-2031987820
+  network: ws
+  port: 443
+  server: 162.159.135.234
+  servername: vp5.1145678.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+- name: vless-2072997695
+  network: ws
+  port: 443
+  server: 104.17.147.22
+  servername: wallweb7.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+- name: ProxyRift 1041
+  type: vless
+  server: 104.16.10.234
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1873
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 170.114.46.6
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1908
+  type: vless
+  server: 104.19.45.205
+  port: 2052
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  servername: eu02.123450908.xyz
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇸🇬 新加坡 | SGP 6
+  server: 104.18.35.152
+  port: 8443
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /site/archive/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: 🇺🇸 美国 | USA 4
+  server: 104.19.46.173
+  port: 2053
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /event/discount/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 9D6DC9
+  server: 172.67.68.157
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-1827151558
+  network: ws
+  port: 2052
+  server: 104.18.0.181
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-1831081766
+  network: ws
+  port: 443
+  server: 104.27.46.35
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-2019979441
+  network: ws
+  port: 8443
+  server: 188.114.99.137
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-2080773077
+  network: ws
+  port: 443
+  server: 104.18.79.242
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+- name: vless-2111963139
+  network: ws
+  port: 8080
+  server: 172.67.68.157
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: VLESS-2189ms-286
+  server: 104.21.70.228
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  udp: true
+- name: '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
+  type: vless
+  server: 104.18.40.100
+  port: 443
+  uuid: d342d11e-d224-4463-b982-532309285094
+  tls: true
+  sni: ccc.010304.xyz
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed
+    headers:
+      Host: ccc.010304.xyz
+- name: ProxyRift 1039
+  type: vless
+  server: 104.27.46.35
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1332
+  type: vless
+  server: 172.64.229.129
+  port: 2052
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  servername: 172.64.229.129
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- type: vless
+  name: youtube@资源分享师_02
+  server: 172.64.153.105
+  port: 2087
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /live/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🇺🇸 美国 | USA 10
+  server: 104.17.158.168
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-7mofj4.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-7mofj4.pages.dev
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | D5CC19
+  server: 172.67.74.177
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: vless-1828032680
+  network: ws
+  port: 443
+  server: 104.16.10.234
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1831066541
+  network: ws
+  port: 443
+  server: 104.16.10.9
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1831074722
+  network: ws
+  port: 443
+  server: 104.19.12.94
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1884660385
+  network: ws
+  port: 2052
+  server: 104.26.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- alterId: 0
+  cipher: auto
+  name: vmess-1897614122
+  network: ws
+  port: 443
+  server: 104.27.0.1
   servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2045028563
-  network: ws
-  port: 443
-  server: 104.18.21.69
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2046916758
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  servername: worker3.laneje8316.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 369686d3-3758-42e6-af32-36fcc2f425dc
-- name: vless-2057922484
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.paneger955.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b
-- name: vless-2059434295
-  network: ws
-  port: 8443
-  server: 104.20.62.55
-  servername: worker3.hemip3575.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-- name: vless-2074021715
-  network: ws
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.fotatoc62553.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
-- name: vless-2074022175
+- name: vless-2086341570
   network: ws
   port: 443
   server: 188.114.98.0
-  servername: farsnewsir.pages.dev
+  servername: senflarelink-node-c43.pages.dev
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-- name: vless-2074061421
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+- name: vless-2089215036
   network: ws
-  port: 443
-  server: 154.197.64.252
-  servername: worker3.keribe1542.workers.dev
-  skip-cert-verify: false
-  tls: true
+  port: 8080
+  server: 172.64.146.66
   type: vless
   udp: true
-  uuid: 39131eb6-88da-481d-8a38-bae3ecbbda7e
-- name: vless-2081699512
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- alterId: 0
+  cipher: auto
+  name: vmess-2110445516
   network: ws
-  port: 443
-  server: 154.197.64.252
-  servername: worker3.haleya4394.workers.dev
+  port: 8443
+  server: 104.18.32.47
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
   tls: true
-  type: vless
-  udp: true
-  uuid: 6b9abde8-3909-4705-9408-a445af4143cc
-- name: vless-2120354235
-  network: ws
-  port: 443
-  server: 172.67.143.104
-  servername: wallweb-a214.acq.lat
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: a214d671-56eb-4064-ae03-94f84c1ff1ea
-- name: vless-2123239243
-  network: ws
-  port: 443
-  server: 104.18.38.195
-  servername: proxytunnel-pjb.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: CA-CLEAN-277
-  type: trojan
-  server: 135.84.79.80
-  port: 443
-  password: dns68
-  sni: trojan.putata.us.kg
-- name: 🇺🇸US_121_2@120
-  server: 172.67.190.164
   type: vmess
-  country: 🇺🇸US
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-2115050081
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-4'
+  type: vless
+  server: 104.18.40.100
+  port: 443
+  uuid: d342d11e-d224-4463-b982-532309285094
+  tls: true
+  sni: ccc.010304.xyz
+  network: ws
+  ws-opts:
+    path: /fp=chromesecurity=tls
+    headers:
+      Host: ccc.010304.xyz
+- name: ProxyRift 1846
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 172.67.68.157
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1949
+  type: vless
+  server: 170.114.45.239
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 170.114.45.239
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-7...
+  network: ws
+  port: 443
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /
+- name: 🇺🇸 美国 | USA 12
+  server: 104.19.35.223
+  port: 443
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /doujin/episodes/dh/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 7DA3D8
+  server: 188.114.99.137
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US 🇺🇸 | @Raydikalx | F51238
+  server: 104.26.13.31
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-1827962637
+  network: ws
+  port: 443
+  server: 104.16.111.195
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1835104654
+  network: ws
+  port: 8080
+  server: 172.66.158.115
+  type: vless
+  udp: true
+  uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db
+- name: vless-2089233074
+  network: ws
+  port: 8080
+  server: 188.114.98.0
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2110108131
+  network: ws
+  port: 80
+  server: 170.114.45.6
+  type: vless
+  udp: true
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+- name: vless-2115050082
+  network: ws
+  port: 2083
+  server: 162.159.152.118
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: VLESS-2395ms-293
+  server: 188.114.98.0
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  udp: true
+- name: '[ts-sf-fly] US16'
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  cipher: auto
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      host: guanwang.awsno.com
+- name: CA-CLEAN-280
+  type: vless
+  server: 135.84.79.177
+  port: 8880
+  uuid: 583ceab3-4022-4553-9158-9bedc625ad4e
+  network: ws
+  ws-opts:
+    path: /Telegram@WangCai2/?ed=2560
+    headers:
+      Host: ip.langmanshanxi.top
+- name: ProxyRift 559
+  type: vless
+  server: 104.16.10.9
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1145
+  type: vless
+  server: 167.17.74.191
+  port: 443
+  udp: true
+  uuid: a4e33dc8-a0e0-49e5-99a8-59994e2e4653
+  encryption: none
+  tls: true
+  servername: us.4subnodes.com
+  client-fingerprint: firefox
+- name: ProxyRift 1192
+  type: vmess
+  server: 104.17.0.1
+  port: 8443
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 1572
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  encryption: none
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+- name: 🇨🇴CO_06_2@5
+  server: 188.114.99.137
+  type: vmess
+  country: 🇨🇴CO
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -2084,75 +1647,87 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       HOST: guanwang.awsno.com
-- type: vmess
-  name: '@DeltaKroneckerGithub_3021_IPV4'
-  server: 172.64.145.93
+- name: 🇸🇬[www.v2nodes.com] vless-SG-8...
+  network: ws
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  skip-cert-verify: false
   tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /fp=chrome
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #15'
+  network: ws
+  port: 8443
+  server: 104.16.156.110
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /drama/out/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 🇺🇸 美国 | USA 6
+  server: 162.159.236.25
+  port: 2096
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8
+    path: /seller/lib/class/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
     headers:
-      Host: guanwang.awsno.com
-- name: vless-1827163696
-  network: ws
-  port: 443
-  server: 199.181.197.99
-  servername: parsa-panel-u48we.wotic15356.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
+      Host: iok.yunn.me
   udp: true
-  uuid: 70756c73-0000-4000-8000-650000000000
-- name: vless-1827783757
-  network: ws
+- name: 🇩🇪DE_3|3.2MB/s
   port: 443
-  server: 172.64.145.94
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-  skip-cert-verify: false
+  server: 172.64.68.89
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-- name: vless-1831071780
-  network: ws
+  type: http
+- name: US 🇺🇸 | @Raydikalx | 85E676
+  server: 104.17.145.43
   port: 2083
-  server: 104.18.1.1
-  servername: vlsovip.1d.mom
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: vless-1827151795
+  network: ws
+  port: 443
+  server: 104.16.10.22
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-- alterId: 0
-  cipher: auto
-  name: vmess-1976258889
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1955214760
   network: ws
-  port: 8443
-  server: 104.24.0.1
-  servername: v2ray1.dozapp.xyz
+  port: 443
+  server: 104.21.219.160
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- alterId: 0
-  cipher: auto
-  name: vmess-1976258895
-  network: ws
-  port: 8443
-  server: 104.18.0.1
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
 - name: vless-1984946875
   network: ws
   port: 443
@@ -2163,286 +1738,6 @@ proxies:
   type: vless
   udp: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2057922469
-  network: ws
-  port: 443
-  server: 154.197.64.252
-  servername: worker3.daticah6555.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f3d27a0-df9a-468d-9889-5dcdcccea6f3
-- name: vless-2066166672
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  servername: worker3.tixid15058.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4f5deb9f-3354-45ec-8f55-b2c6b4cb149a
-- name: vless-2074463383
-  network: ws
-  port: 443
-  server: 172.66.0.1
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2076883003
-  network: ws
-  port: 2052
-  server: 162.159.140.245
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2083718745
-  network: ws
-  port: 443
-  server: 172.66.170.172
-  servername: e33xr.qzz.io
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-- name: vless-2083719412
-  network: ws
-  port: 2053
-  server: 154.211.8.152
-  servername: proxy-1cu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-- name: vless-2089215036
-  network: ws
-  port: 8080
-  server: 172.64.146.66
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: trojan-2117888845
-  password: m2fGkpYz7VCE
-  port: 2083
-  server: 104.18.40.45
-  skip-cert-verify: false
-  sni: rayan83-ys13hglt-t3.rayan-83.workers.dev
-  type: trojan
-  udp: true
-- name: vless-2123618545
-  network: ws
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.cexewob845.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: eac64826-e281-49c2-88bf-cd0078675b09
-- name: ProxyRift 1839
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: vless-2108104587
-  network: ws
-  port: 8080
-  server: 8.6.112.4
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2123239230
-  network: ws
-  port: 2087
-  server: 104.26.6.255
-  servername: proxytunnel-aav.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: CA 🇨🇦 | @Raydikalx | 9D4A61
-  server: 188.114.98.0
-  port: 443
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  servername: pics.plumstatic.com
-  network: xhttp
-  xhttp-opts:
-    path: /xh
-    host: pics.plumstatic.com
-    mode: auto
-- name: vless-1853969359
-  network: ws
-  port: 443
-  server: 104.18.42.98
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1863476159
-  network: ws
-  port: 443
-  server: 104.21.6.186
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1927723272
-  network: ws
-  port: 2083
-  server: 172.67.131.125
-  servername: smart-edge-424.arti98399-1905.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: f418674e-f518-4318-8ff9-e10000000046
-- name: vless-2007930053
-  network: ws
-  port: 443
-  server: 172.64.155.209
-  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
-- name: vless-2017869878
-  network: ws
-  port: 8080
-  server: 104.17.0.1
-  type: vless
-  udp: true
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-- name: vless-2064602751
-  network: ws
-  port: 8443
-  server: 104.25.99.169
-  servername: cf-smart-354.pnihastam7021.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
-- name: vless-2066167608
-  network: ws
-  port: 443
-  server: 8.6.112.0
-  servername: worker3.jiyaho8345.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-- name: vless-2068166176
-  network: ws
-  port: 443
-  server: 104.18.25.196
-  servername: wallweb-4ez.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-- name: vless-2076883002
-  network: ws
-  port: 2052
-  server: 104.24.0.1
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2123238293
-  network: ws
-  port: 2083
-  server: 104.16.218.9
-  servername: proxytunnel-bv3.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: US 🇺🇸 | @Raydikalx | 2F4D2F
-  server: aisplay.ais.co.th
-  port: 80
-  type: vless
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
-  udp: true
-  tls: false
-  servername: aisplay.ais.co.th
-  network: ws
-  ws-opts:
-    path: /atm
-    headers:
-      Host: d3saayob5cvi7l.cloudfront.net
-- name: vless-1831073705
-  network: ws
-  port: 443
-  server: 104.18.34.200
-  servername: pmpmppm.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-- name: trojan-1853491976
-  password: trojan
-  port: 8443
-  server: 104.18.35.86
-  skip-cert-verify: true
-  sni: longwanghen.pages.dev
-  type: trojan
-  udp: true
-- name: trojan-1949963961
-  password: 70756c73-0000-4000-8000-650000000000
-  port: 443
-  server: 199.181.197.99
-  skip-cert-verify: false
-  sni: parsa-panel-u48we.wotic15356.workers.dev
-  type: trojan
-  udp: true
-- name: vless-2074061363
-  network: ws
-  port: 443
-  server: 45.135.235.255
-  servername: worker3.voxili9688.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: a299e0aa-1613-476b-b488-8ee8337d9ae1
-- name: vless-2074348189
-  network: ws
-  port: 443
-  server: 5.175.141.15
-  servername: worker2.peramip455.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: f863bc2a-daf7-4c9c-8070-b780ddbaddcb
 - name: vless-2076882997
   network: ws
   port: 2052
@@ -2450,424 +1745,170 @@ proxies:
   type: vless
   udp: true
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- alterId: 0
-  cipher: auto
-  name: vmess-2077392598
+- name: vless-2076883003
+  network: ws
+  port: 2052
+  server: 162.159.140.245
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-2083717676
   network: ws
   port: 443
-  server: 172.67.156.116
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2077966389
-  network: ws
-  port: 2053
-  server: 188.114.97.6
-  servername: levikoconfig.levikogjgfdd.ir
+  server: 154.197.64.252
+  servername: worker3.harijo3330.workers.dev
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-- alterId: 0
-  cipher: auto
-  name: vmess-2078922886
+  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+- name: vless-2110638728
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2111148362
+  network: ws
+  port: 8080
+  server: 104.16.80.73
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: ProxyRift 1198
+  type: vless
+  server: 104.26.12.31
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 104.26.12.31
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1869
+  type: vless
+  server: 104.16.118.43
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.16.118.43
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- type: vless
+  name: youtube@资源分享师_298
+  server: v8.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  udp: true
+  tls: true
+  servername: v8.fi-9.ccwu.cc
+  sni: v8.fi-9.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /KLERC0A9j2LhhX7
+    headers:
+      Host: v8.fi-9.ccwu.cc
+    v2ray-http-upgrade: true
+- type: vless
+  name: youtube@资源分享师_309
+  server: 104.16.100.249
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  tls: true
+  servername: senflarelink-node-lyrx02.pages.dev
+  sni: senflarelink-node-lyrx02.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-lyrx02.pages.dev
+- type: vless
+  name: youtube@资源分享师_333
+  server: 104.20.30.241
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ad/collect/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: vless-1831076395
+  network: ws
+  port: 443
+  server: 104.19.48.107
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1949090336
+  network: ws
+  port: 8080
+  server: 104.26.0.1
+  type: vless
+  udp: true
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+- name: vless-2072996736
+  network: ws
+  port: 443
+  server: 104.18.25.135
+  servername: wallweb-4ez.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+- name: vless-2078922837
   network: ws
   port: 443
   server: 188.114.96.3
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-2083723495
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: senflarelink-node-7uv.pages.dev
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: vless-2086046660
-  network: ws
-  port: 8443
-  server: 104.18.83.84
-  servername: worker3.hiyere5918.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2
-- name: vless-2090015134
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-2112052621
   network: ws
   port: 8080
-  server: 104.18.33.45
+  server: 199.181.197.1
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2095954814
-  network: ws
-  port: 443
-  server: 172.67.67.178
-  servername: rayan-007.nastaran.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-- name: vless-2107748091
-  network: ws
-  port: 2052
-  server: 104.19.45.195
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2117817022
-  network: ws
-  port: 8443
-  server: 104.21.27.10
-  servername: va3lsho.aziziv3l.shop
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ffe823f-0a18-4765-a740-77db5d9152e8
-- name: vless-2123239176
-  network: ws
-  port: 443
-  server: 104.19.46.172
-  servername: proxytunnel-4j6.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239238
-  network: ws
-  port: 2096
-  server: 162.159.158.24
-  servername: proxytunnel-f0f.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-1827151478
-  network: ws
-  port: 443
-  server: 104.16.111.102
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1827151484
-  network: ws
-  port: 2052
-  server: 172.64.150.43
-  type: vless
-  udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-1827975820
-  network: ws
-  port: 80
-  server: 104.21.73.135
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
-- alterId: 0
-  cipher: auto
-  name: vmess-2015427246
-  network: ws
-  port: 8443
-  server: 141.193.213.21
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-- name: vless-2045039557
-  network: ws
-  port: 443
-  server: 104.18.41.190
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2063553484
+- name: vless-2116291396
   network: ws
   port: 2083
-  server: 104.17.47.58
-  servername: worker3.hemip3575.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-- name: vless-2064837138
-  network: ws
-  port: 8443
-  server: 104.18.190.52
-  servername: wallweb-boi.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8895be79-9817-4011-b81a-14a35a3d328e
-- name: vless-2072996705
-  network: ws
-  port: 443
-  server: 104.18.89.52
-  servername: ssj-wkg.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc
-- name: vless-2077966394
-  network: ws
-  port: 2083
-  server: 104.16.205.65
-  servername: ahmad99hoseini.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: trojan-2090252106
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2090293549
-  network: ws
-  port: 8443
-  server: 104.18.19.2
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-- name: vless-2095954877
-  network: ws
-  port: 443
-  server: 104.20.19.236
-  servername: tn1r.eu.cc
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
-- name: vless-2120525864
-  network: ws
-  port: 443
-  server: 172.67.226.201
-  servername: dkt9xnol9qmo.k67412042.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
-- name: vless-2123239257
-  network: ws
-  port: 443
-  server: 104.19.57.92
-  servername: proxytunnel-e5i.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: ProxyRift 1605
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  encryption: none
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-- name: vless-2123239270
-  network: ws
-  port: 2053
-  server: 104.20.30.190
-  servername: proxytunnel-dze.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239239
-  network: ws
-  port: 443
-  server: 188.164.248.18
-  servername: proxytunnel-beg.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: 🏳[www.v2nodes.com] trojan-
-  network: ws
-  password: '123456'
-  port: 2096
-  server: 104.18.35.86
-  skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-    path: /
-- name: US 🇺🇸 | @Raydikalx | 6E2BE7
-  server: 172.67.192.112
-  port: 443
-  type: vless
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  udp: true
-  tls: true
-  servername: sync.2ml.bid
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-direct
-- name: vless-1828374447
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-1831081766
-  network: ws
-  port: 443
-  server: 104.27.46.35
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- alterId: 0
-  cipher: auto
-  name: vmess-1833713781
-  network: ws
-  port: 443
-  server: 172.64.229.21
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-- name: vless-1956781268
-  network: ws
-  port: 2096
-  server: 104.25.0.1
-  servername: levikoconfig.levikogjgfdd.ir
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-- name: vless-2062866806
-  network: ws
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.sicoro1729.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 10997f19-2951-4a9b-a26f-611a6bd72d02
-- name: vless-2066166674
-  network: ws
-  port: 443
-  server: 104.18.47.161
-  servername: ahmad99hoseini.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: vless-2077968283
-  network: ws
-  port: 443
-  server: www.speedtest.net
-  servername: fetu-h75c.biso-8npjxp.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d72527e1-0091-46ad-ba0b-e2197613ffed
-- name: vless-2078999828
-  network: ws
-  port: 443
-  server: 104.19.192.41
-  servername: working.prodarsalan808.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13682b28-a4d6-409b-95d3-d703b87e5111
-- name: trojan-2095953791
-  password: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
-  port: 443
-  server: 104.24.210.142
-  skip-cert-verify: false
-  sni: fgzb39ezu86s.ycz7syeeu3is.workers.dev
-  type: trojan
-  udp: true
-- name: vless-2097043275
-  network: ws
-  port: 8080
-  server: 188.114.99.0
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: vless-2118578023
-  network: ws
-  port: 2083
-  server: 172.64.150.205
+  server: 104.26.14.111
   servername: site.check-looks.space
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-- name: vless-2124799659
-  network: ws
-  port: 80
-  server: 151.101.65.57
-  type: vless
-  udp: true
-  uuid: 85a15603-7fb2-4c53-967c-4e3c63523a41
-- name: VLESS-3709ms-188
-  server: 104.16.10.72
+- name: VLESS-6286ms-330
+  server: 104.19.48.107
   port: 443
   type: vless
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -2880,43 +1921,205 @@ proxies:
     headers:
       Host: jp3.yohototo.top
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇳🇱NL_9|2.4MB/s
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+- name: ProxyRift 714
+  type: vless
+  server: 104.21.28.121
   port: 443
-  server: 104.21.79.17
-  skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
   udp: true
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  encryption: none
+  tls: true
+  servername: 3.66-02.kdns.fr
+  client-fingerprint: firefox
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /75ORQgNr6jZIslIsSj
+    host: 3.66-02.kdns.fr
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: US 🇺🇸 | @Raydikalx | 1E134E
-  server: 104.19.28.32
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: 🇺🇸 美国 | USA 15
+  server: 104.19.56.65
   port: 443
   type: vless
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  packet-encoding: xudp
+  servername: senflarelink-node-wvu0gh.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-wvu0gh.pages.dev
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 9B8E38
+  server: 104.26.14.111
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
-  servername: sync.2ml.bid
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-direct
-- name: US 🇺🇸 | @Raydikalx | D6B883
-  server: 104.18.0.1
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- alterId: 0
+  cipher: auto
+  name: vmess-1827159639
+  network: ws
   port: 8443
+  server: chatgpt.com
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
   type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-1853491095
+  network: ws
+  port: 443
+  server: 104.18.153.10
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-1950777716
+  network: ws
+  port: 443
+  server: 104.18.42.163
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- name: vless-1963972088
+  network: ws
+  port: 443
+  server: 104.27.0.1
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-2025739214
+  network: ws
+  port: 443
+  server: 188.114.99.137
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2074021302
+  network: ws
+  port: 2052
+  server: 104.17.3.81
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-2074058435
+  network: ws
+  port: 443
+  server: 104.21.75.4
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+- name: vless-2074348189
+  network: ws
+  port: 443
+  server: 5.175.141.15
+  servername: worker2.peramip455.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f863bc2a-daf7-4c9c-8070-b780ddbaddcb
+- name: vless-2089232086
+  network: ws
+  port: 8080
+  server: 172.64.154.211
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- client-fingerprint: chrome
+  name: '[cbusifabcap-clashmeta] 🇦🇪AE_1|102KB/s|M003-260806'
+  network: ws
+  port: 443
+  server: blob.plumstatic.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: blob.plumstatic.com
+- name: ProxyRift 268
+  type: vless
+  server: 104.21.26.207
+  port: 443
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+  tls: true
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
+    headers:
+      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+- name: ProxyRift 1139
+  type: vless
+  server: 172.64.190.13
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1193
+  type: vmess
+  server: 104.18.0.181
+  port: 8443
+  udp: true
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
-  udp: true
   tls: true
   servername: v2ray1.dozapp.xyz
   network: ws
@@ -2924,122 +2127,101 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: vless-1889548557
-  network: ws
-  port: 443
-  server: chatgpt.com
-  servername: parsa-panel-dy55x.railway1385-2a46.workers.dev
-  skip-cert-verify: false
-  tls: true
+- name: ProxyRift 1353
   type: vless
-  udp: true
-  uuid: 64726966-0000-4000-8000-740000000000
-- name: vless-2045031563
-  network: ws
-  port: 443
-  server: 104.16.149.244
-  servername: 9t94roac1ew8n93sdrq.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
-- name: vless-2053871139
-  network: ws
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.kexaxik407.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: c07a5829-7555-48ac-a08a-0799332b32e1
-- name: vless-2076883004
-  network: ws
+  server: 104.17.3.81
   port: 2052
-  server: 104.19.45.205
-  type: vless
   udp: true
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-- name: vless-2105432223
+  servername: 172.67.146.84
   network: ws
-  port: 443
-  server: 23.227.38.74
-  servername: w893x0ww2xv6w.7lhe8hsggq.workers.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ffbeec7a-1651-4c66-9805-9ae1458a12b4
-- name: vless-2123239233
-  network: ws
-  port: 443
-  server: 172.67.74.177
-  servername: proxytunnel-beg.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239268
-  network: ws
-  port: 2087
-  server: 172.64.83.225
-  servername: proxytunnel-46z.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239244
-  network: ws
-  port: 2087
-  server: 172.64.153.104
-  servername: proxytunnel-5ez.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- name: vless-2123239224
-  network: ws
-  port: 2087
-  server: 172.67.163.219
-  servername: proxytunnel-66c.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #1'
-  network: ws
-  port: 443
-  server: 104.17.68.64
-  servername: cf.paisp.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: e73d0c47-947f-49a4-aef2-967aaa7b9e6f
   ws-opts:
+    path: /rain1226
     headers:
-      Host: cf.paisp.online
-    path: /ws
-- name: US 🇺🇸 | @Raydikalx | 42F915
-  server: 104.16.6.70
+      Host: eu02.123450908.xyz
+- type: vless
+  name: youtube@资源分享师_11
+  server: 172.67.251.141
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /downloads/seasons/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- type: vless
+  name: youtube@资源分享师_321
+  server: n5.20260926-0x.ccwu.cc
   port: 443
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  udp: true
+  tls: true
+  servername: n5.20260926-0x.ccwu.cc
+  sni: n5.20260926-0x.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /m8KeSXMiVCuEBVozMsGN766ZWk
+    headers:
+      Host: n5.20260926-0x.ccwu.cc
+    v2ray-http-upgrade: true
+- type: vless
+  name: youtube@资源分享师_328
+  server: 172.67.68.197
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /about/discuss/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🏁ZZ_129_2@128
+  server: 104.18.42.163
   type: vmess
+  country: 🏁ZZ
+  port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
-  udp: true
-  tls: true
-  servername: guanwang.awsno.com
   network: ws
+  servername: guanwang.awsno.com
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
   ws-opts:
     path: /hls/cctv5phd.m3u8
     headers:
-      Host: guanwang.awsno.com
+      HOST: guanwang.awsno.com
+- client-fingerprint: unsafe
+  encryption: none
+  name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+  network: ws
+  port: 443
+  server: 172.64.152.19
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - alterId: 0
   cipher: auto
   name: vmess-1827157636
@@ -3052,312 +2234,1534 @@ proxies:
   type: vmess
   udp: true
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-1831066830
+  network: ws
+  port: 443
+  server: 104.16.10.72
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-2076883002
+  network: ws
+  port: 2052
+  server: 104.24.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922898
+  network: ws
+  port: 80
+  server: 104.17.0.1
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2097043275
+  network: ws
+  port: 8080
+  server: 188.114.99.0
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2107748091
+  network: ws
+  port: 2052
+  server: 104.19.45.195
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-2110930818
+  network: ws
+  port: 8080
+  server: 104.26.13.54
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: VLESS-2261ms-289
+  server: 104.18.12.178
+  port: 443
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  tls: true
+  servername: kfz.enzonic.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kfz.enzonic.dev
+  udp: true
+- name: ProxyRift 1180
+  type: vmess
+  server: 188.114.99.137
+  port: 8443
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 1442
+  type: vless
+  server: 172.67.209.246
+  port: 443
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
+- name: US 🇺🇸 | @Raydikalx | 9F7566
+  server: 104.16.148.244
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-1854335913
+  network: ws
+  port: 443
+  server: 104.16.10.104
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-1897614116
+  network: ws
+  port: 443
+  server: 172.66.0.1
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-2030844636
+  network: ws
+  port: 443
+  server: 104.21.80.180
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2074463383
+  network: ws
+  port: 443
+  server: 172.66.0.1
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-2102552218
+  network: ws
+  port: 80
+  server: support.zoom.us
+  type: vless
+  udp: true
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+- name: vless-2110930816
+  network: ws
+  port: 8080
+  server: 104.20.6.134
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: VLESS-2094ms-280
+  server: 104.19.33.25
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  udp: true
+- name: ProxyRift 1122
+  type: vless
+  server: 23.227.38.74
+  port: 443
+  udp: true
+  uuid: ffbeec7a-1651-4c66-9805-9ae1458a12b4
+  tls: true
+  servername: w893x0ww2xv6w.7lhe8hsggq.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: w893x0ww2xv6w.7lhe8hsggq.workers.dev
+- name: ProxyRift 1136
+  type: vless
+  server: 104.16.10.72
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1866
+  type: vless
+  server: 172.64.154.211
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 172.64.154.211
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1963
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 172.64.150.28
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- type: vless
+  name: youtube@资源分享师_312
+  server: 172.64.150.197
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  tls: true
+  servername: senflarelink-node-6b9.pages.dev
+  sni: senflarelink-node-6b9.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-6b9.pages.dev
+- name: vless-2118235938
+  network: ws
+  port: 8080
+  server: 104.16.148.244
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: CA 🇨🇦 | @Raydikalx | 5B1E52
+  server: 162.159.152.118
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: vless-1935807325
+  network: ws
+  port: 8080
+  server: 170.114.45.6
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2093357371
+  network: ws
+  port: 80
+  server: support.zoom.us
+  type: vless
+  udp: true
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+- name: vless-2119892433
+  network: ws
+  port: 443
+  server: res.plumstatic.com
+  servername: res.plumstatic.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+- name: VLESS-174ms-025
+  server: 104.20.0.89
+  port: 2053
+  type: vless
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  tls: true
+  servername: farsnewsir.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+  udp: true
+- name: ProxyRift 1812
+  type: vless
+  server: support.zoom.us
+  port: 80
+  udp: true
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  servername: support.zoom.us
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- type: vless
+  name: youtube@资源分享师_06
+  server: 172.67.251.219
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  sni: hhh-73a.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /movies/live/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- type: vless
+  name: youtube@资源分享师_297
+  server: g2.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  udp: true
+  tls: true
+  servername: g2.fi-9.ccwu.cc
+  sni: g2.fi-9.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /KLERC0A9j2LhhX7
+    headers:
+      Host: g2.fi-9.ccwu.cc
+    v2ray-http-upgrade: true
+- name: US 🇺🇸 | @Raydikalx | 2DA71D
+  server: 188.114.99.137
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: guanwang.awsno.com
+- name: vless-1829720999
+  network: ws
+  port: 443
+  server: 104.16.10.56
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-1855820444
+  network: ws
+  port: 80
+  server: cf.0sm.com
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-2047547561
+  network: ws
+  port: 80
+  server: 188.114.99.137
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922880
+  network: ws
+  port: 80
+  server: 104.18.0.1
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2089216038
+  network: ws
+  port: 8080
+  server: 172.64.150.28
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2111148360
+  network: ws
+  port: 8080
+  server: 104.16.6.70
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: vless-2118724916
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  servername: worker3.cidayo573832.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
+- name: VLESS-5011ms-322
+  server: kfz.enzonic.dev
+  port: 443
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kfz.enzonic.dev
+  udp: true
+- name: ProxyRift 226
+  type: vless
+  server: 172.67.168.139
+  port: 443
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+  encryption: none
+  tls: true
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
+    headers:
+      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+- name: ProxyRift 1829
+  type: vless
+  server: 104.16.0.1
+  port: 2052
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  servername: eu02.123450908.xyz
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: ProxyRift 1913
+  type: vless
+  server: 104.18.21.69
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 104.18.21.69
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-2102552220
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇱🇰[www.v2nodes.com] vless-LK-6...
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  tls: false
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: vless-1827152013
+  network: ws
+  port: 443
+  server: 104.16.10.84
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1828374596
+  network: ws
+  port: 443
+  server: 104.21.33.59
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1853969359
+  network: ws
+  port: 443
+  server: 104.18.42.98
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1853992565
+  network: ws
+  port: 2087
+  server: 188.164.248.81
+  servername: whitecreeper.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
+- name: vless-1897614134
+  network: ws
+  port: 2052
+  server: 104.16.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- alterId: 0
+  cipher: auto
+  name: vmess-1952992200
+  network: ws
+  port: 8443
+  server: 188.114.97.3
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-1956781259
+  network: ws
+  port: 2052
+  server: 104.25.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- alterId: 0
+  cipher: auto
+  name: vmess-1976258889
+  network: ws
+  port: 8443
+  server: 104.24.0.1
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-1979727777
+  network: ws
+  port: 2082
+  server: 104.17.147.22
+  type: vless
+  udp: true
+  uuid: 882841d6-2d95-45a8-f982-b42b3b92b77f
+- name: vless-1992212496
+  network: ws
+  port: 443
+  server: 104.18.0.1
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-2079055939
+  network: ws
+  port: 443
+  server: 104.16.6.70
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- alterId: 0
+  cipher: auto
+  name: vmess-2090293549
+  network: ws
+  port: 8443
+  server: 104.18.19.2
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-2095954049
+  network: ws
+  port: 443
+  server: 172.67.168.139
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+- name: '[cbusifabcap-uri] ❓Other_40|239KB/s|M003-260806'
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: ProxyRift 1128
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1141
+  type: vless
+  server: 104.16.10.84
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1163
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  udp: true
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  encryption: none
+  tls: true
+  servername: farsnewsir.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048
+    headers:
+      Host: farsnewsir.pages.dev
+- name: ProxyRift 1176
+  type: vmess
+  server: 104.16.6.70
+  port: 443
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: ProxyRift 1183
+  type: vmess
+  server: 104.16.0.1
+  port: 8443
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 1946
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 170.114.45.6
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1956
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #13'
+  network: ws
+  port: 2087
+  server: 104.19.46.212
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+    path: /content/picture/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+- name: 🇩🇪 德国 | DEU 8
+  server: 141.101.113.189
+  port: 8443
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  tls: true
+  servername: iok.yunn.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /uploads/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+  udp: true
+- name: vless-1827150430
+  network: ws
+  port: 80
+  server: 38.107.232.36
+  type: vless
+  udp: true
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+- name: vless-1827151478
+  network: ws
+  port: 443
+  server: 104.16.111.102
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1853969345
+  network: ws
+  port: 443
+  server: 104.16.10.2
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1996190716
+  network: ws
+  port: 443
+  server: 199.181.197.99
+  servername: parsa-panel-u48we.wotic15356.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 70756c73-0000-4000-8000-650000000000
+- name: vless-2013002114
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
+- name: vless-2074021715
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  servername: worker3.fotatoc62553.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: af3631e1-b5ca-430c-8d1c-bf6ea25041f4
+- alterId: 0
+  cipher: auto
+  name: vmess-2077392598
+  network: ws
+  port: 443
+  server: 172.67.156.116
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- name: vless-2077565816
+  network: ws
+  port: 2052
+  server: 104.17.0.1
+  type: vless
+  udp: true
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: vless-2111963138
+  network: ws
+  port: 8080
+  server: 104.26.12.31
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: '[cbusifabcap-uri] 🇹🇭TH_1|554KB/s|A004-260618'
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  network: ws
+  ws-opts:
+    path: /pro
+    headers:
+      Host: d3ovxdam53bl8f.cloudfront.net
+- name: ProxyRift 895
+  type: vless
+  server: 104.16.90.120
+  port: 2095
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  servername: render.com
+  network: httpupgrade
+  httpupgrade-opts:
+    host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: ProxyRift 1199
+  type: vless
+  server: 104.20.6.134
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  encryption: none
+  servername: 104.20.6.134
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1945
+  type: vless
+  server: 104.16.6.70
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.16.6.70
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: US 🇺🇸 | @Raydikalx | 028A48
+  server: guanwang.awsno.com
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+- alterId: 0
+  cipher: auto
+  name: vmess-1938787731
+  network: ws
+  port: 8443
+  server: 188.114.96.3
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- alterId: 0
+  cipher: auto
+  name: vmess-1961366609
+  network: ws
+  port: 8443
+  server: 104.16.0.1
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-2074401733
+  network: ws
+  port: 443
+  server: 46.202.30.193
+  servername: worker3.tacemor185.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
+- name: vless-2117128082
+  network: ws
+  port: 8080
+  server: 172.67.66.177
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: VLESS-3598ms-312
+  server: 104.21.33.59
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  udp: true
+- name: ProxyRift 1868
+  type: vless
+  server: 104.19.229.21
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.19.229.21
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: ProxyRift 1871
+  type: vless
+  server: 104.16.80.73
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.16.80.73
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- type: vless
+  name: youtube@资源分享师_293
+  server: g0.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  udp: true
+  tls: true
+  servername: g0.fi-9.ccwu.cc
+  sni: g0.fi-9.ccwu.cc
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /KLERC0A9j2LhhX7
+    headers:
+      Host: g0.fi-9.ccwu.cc
+    v2ray-http-upgrade: true
+- name: 🏳[www.v2nodes.com] trojan-
+  network: ws
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
+- alterId: 0
+  cipher: auto
+  name: vmess-1833713800
+  network: ws
+  port: 80
+  server: 172.67.187.145
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+- alterId: 0
+  cipher: auto
+  name: vmess-1961366608
+  network: ws
+  port: 8443
+  server: 104.25.0.1
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-2074058373
+  network: ws
+  port: 443
+  server: 104.21.26.207
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+- name: vless-2117887833
+  network: ws
+  port: 2096
+  server: 104.26.7.214
+  servername: mp4hrxzwokfdt8e5z9.7gdi7bdlmm.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 619266a9-9278-4727-8608-e6927b3d4afc
+- name: AU-CLEAN-199
+  type: vless
+  server: 202.166.187.132
+  port: 443
+  uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+  tls: true
+  servername: f.yoptybla.ru
+  fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f.yoptybla.ru
+- name: ProxyRift 1129
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1131
+  type: vless
+  server: 104.21.0.87
+  port: 443
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: ProxyRift 1948
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.18.33.45
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-1827152152
+  network: ws
+  port: 443
+  server: 104.21.0.87
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: vless-1827152273
+  network: ws
+  port: 443
+  server: 162.159.254.3
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- alterId: 0
+  cipher: auto
+  name: vmess-1827159496
+  network: ws
+  port: 8443
+  server: 104.21.57.84
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+- name: vless-1828374447
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: trojan-2117888838
+  password: d5lYSFw75vFK
+  port: 2053
+  server: 104.26.4.138
+  skip-cert-verify: false
+  sni: rayan70-vjva3p2q-t2.rayan-70.workers.dev
+  type: trojan
+  udp: true
+- name: ProxyRift 556
+  type: vless
+  server: presstv.com
+  port: 443
+  udp: true
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  encryption: none
+  tls: true
+  servername: d3cpw53jfl2hkb.cloudfront.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d3cpw53jfl2hkb.cloudfront.net
+- name: ProxyRift 1865
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  servername: 104.18.41.190
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: vless-2076882018
+  network: ws
+  port: 8080
+  server: 104.18.30.133
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: US 🇺🇸 | @Raydikalx | 34F7FE
+  server: 104.18.30.133
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  servername: free.nadun.store
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- alterId: 0
+  cipher: auto
+  name: vmess-2078922822
+  network: ws
+  port: 443
+  server: 172.66.0.1
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+- name: vless-2096525122
+  network: ws
+  port: 80
+  server: 188.114.99.137
+  type: vless
+  udp: true
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
 proxy-groups:
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - vless-2045040556
-  - AU-CLEAN-200
-  - vless-2066166681
-  - vless-2074021302
-  - vless-1853491092
-  - vless-1835078685
-  - vless-2047945451
-  - vless-2095954715
-  - vless-2113276021
-  - vless-2074401733
-  - vless-2045042555
-  - vless-2046916807
-  - vless-2095954887
-  - vless-2111383926
-  - vless-2123239221
-  - vless-1947014531
-  - vless-1963972088
-  - vless-2111148363
-  - ProxyRift 1999
-  - vless-2045032565
-  - vless-2123239189
-  - vless-2045031561
-  - vless-2095358027
-  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - vless-1829720999
-  - trojan-2013005432
-  - vless-2045029562
-  - vless-2045030560
-  - vless-2045032562
-  - vless-2049223767
-  - vless-2102789765
-  - vless-2111963139
-  - vless-1926288592
-  - vless-2111383930
-  - vless-1827151787
-  - vless-1827151795
-  - vless-1879070126
-  - vless-2078922909
-  - vmess-2104890644
-  - vless-2111383938
-  - vless-2123239198
-  - shadowsocks-2066778717
-  - vless-1828374560
-  - vless-1848100138
-  - vless-1854335913
-  - vless-1959307743
-  - vless-1984990538
-  - vless-2077565816
-  - vless-2090016132
-  - vless-2123239178
-  - vless-2086199040
-  - vless-1828654076
-  - vless-1853491997
-  - vmess-1868031369
-  - vless-2117128081
-  - vless-2123239219
-  - US 🇺🇸 | @Raydikalx | 30B1A5
-  - vless-1827152273
-  - vless-1831070275
-  - vless-1835104654
-  - vless-1853476062
-  - vless-2021763220
-  - vless-2045033560
-  - vless-2072392308
-  - vmess-2074248073
-  - vless-2105386980
-  - ProxyRift 1848
-  - US 🇺🇸 | @Raydikalx | 0FB8B2
-  - vless-1827151926
-  - vless-1996111821
-  - vmess-2078922898
-  - vless-2095954902
-  - VLESS-3994ms-190
-  - CA 🇨🇦 | @Raydikalx | 4EF59A
-  - vless-1831074080
-  - vless-1963972823
-  - vless-2077966426
-  - vless-2118724916
-  - vless-2123239229
-  - vmess-1827159661
-  - vless-2045029569
-  - vless-2072997695
-  - vless-2077966561
-  - vless-2121514005
-  - vless-2111963135
-  - vless-1827151453
-  - trojan-2025723273
-  - vless-2044841941
-  - vmess-2047547561
-  - vless-2065499182
-  - vless-2077966572
-  - vless-2112052621
-  - US_speednode_0027
-  - US 🇺🇸 | @Raydikalx | F135D5
-  - US 🇺🇸 | @Raydikalx | 835B2A
-  - vless-1827975852
-  - vless-2049226769
-  - vless-2072502706
-  - vless-2076883001
-  - vless-2123239248
-  - vless-2123239261
-  - vmess-1854107773
-  - vless-1967725974
-  - vless-2115050082
-  - vless-2120588662
-  - vless-2123239207
-  - vless-1939846037
-  - vmess-1952992200
-  - vless-2077966374
-  - vless-2112507645
-  - ProxyRift 1829
-  - vless-2123239180
-  - vless-1828139051
-  - vmess-1854107784
-  - trojan-2059965627
-  - vless-2066166687
-  - vless-2074057728
-  - vless-2078554950
-  - vless-2095954857
-  - vless-2123239195
-  - vless-2111148360
-  - vless-2123239186
-  - CA 🇨🇦 | @Raydikalx | 31F939
-  - vless-1853331605
-  - vless-1946593174
-  - vless-1966506648
-  - vless-1969498315
-  - vless-2045033559
-  - vless-2063346571
-  - vless-2071205581
-  - vless-2077967194
-  - vless-2123239240
-  - vless-2123239266
-  - ProxyRift 1905
-  - vless-2123239187
-  - 🇸🇬[www.v2nodes.com] vless-SG-8...
-  - CA 🇨🇦 | @Raydikalx | 840CB2
-  - vless-1831066541
-  - vless-1856790263
-  - vless-1863468525
-  - vless-2008695906
-  - vless-2046916781
-  - vless-2049233766
-  - vless-2072996690
-  - vless-2077966450
-  - vless-2120326293
-  - vless-2121152529
-  - vless-2123225888
-  - vless-2123239250
-  - ProxyRift 1144
-  - ProxyRift 1426
-  - ProxyRift 1864
-  - ProxyRift 2000
-  - vless-2106477551
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US 🇺🇸 | @Raydikalx | 2B8F27
-  - US 🇺🇸 | @Raydikalx | E75AED
-  - vless-1929068625
-  - vless-2058978404
-  - vless-2067165542
-  - vless-2096253330
-  - vless-2116291397
-  - vless-1828654071
-  - vless-1828654080
-  - vless-1831076395
-  - vless-1835103663
-  - vless-1853476976
-  - vless-1956781259
-  - vless-2039464983
-  - vless-2074404508
-  - vmess-2078451584
-  - vmess-2078922833
-  - vless-2078998851
-  - vless-2087533312
-  - vless-2113276034
-  - vless-2123239213
-  - vless-2123239274
-  - 🇺🇸US_120_2@119
-  - vless-2072996752
-  - vless-2076882998
-  - vmess-2077392591
-  - vless-2079223028
-  - trojan-2114762799
-  - vless-2123239204
-  - ProxyRift 897
-  - ProxyRift 030
-  - vless-2123239217
-  - 🇺🇸US_119_2@118
-  - vless-1828032675
-  - vless-1853969345
-  - vmess-1961366609
-  - vmess-2013875511
-  - vmess-2030844636
-  - vless-2045028563
-  - vless-2046916758
-  - vless-2057922484
-  - vless-2059434295
-  - vless-2074021715
-  - vless-2074022175
-  - vless-2074061421
-  - vless-2081699512
-  - vless-2120354235
-  - vless-2123239243
-  - CA-CLEAN-277
-  - 🇺🇸US_121_2@120
-  - '@DeltaKroneckerGithub_3021_IPV4'
-  - vless-1827163696
-  - vless-1827783757
-  - vless-1831071780
-  - vmess-1976258889
-  - vmess-1976258895
-  - vless-1984946875
-  - vless-2057922469
-  - vless-2066166672
-  - vless-2074463383
-  - vless-2076883003
-  - vless-2083718745
-  - vless-2083719412
-  - vless-2089215036
-  - trojan-2117888845
-  - vless-2123618545
-  - ProxyRift 1839
-  - vless-2108104587
-  - vless-2123239230
-  - CA 🇨🇦 | @Raydikalx | 9D4A61
-  - vless-1853969359
-  - vless-1863476159
-  - vless-1927723272
-  - vless-2007930053
-  - vless-2017869878
-  - vless-2064602751
-  - vless-2066167608
-  - vless-2068166176
-  - vless-2076883002
-  - vless-2123238293
-  - US 🇺🇸 | @Raydikalx | 2F4D2F
-  - vless-1831073705
-  - trojan-1853491976
-  - trojan-1949963961
-  - vless-2074061363
-  - vless-2074348189
-  - vless-2076882997
-  - vmess-2077392598
-  - vless-2077966389
-  - vmess-2078922886
-  - vless-2083723495
-  - vless-2086046660
-  - vless-2090015134
-  - vless-2095954814
-  - vless-2107748091
-  - vless-2117817022
-  - vless-2123239176
-  - vless-2123239238
-  - vless-1827151478
-  - vless-1827151484
-  - vless-1827975820
-  - vmess-2015427246
-  - vless-2045039557
-  - vless-2063553484
-  - vless-2064837138
-  - vless-2072996705
-  - vless-2077966394
-  - trojan-2090252106
-  - vmess-2090293549
-  - vless-2095954877
-  - vless-2120525864
-  - vless-2123239257
-  - ProxyRift 1605
-  - vless-2123239270
-  - vless-2123239239
-  - 🏳[www.v2nodes.com] trojan-
-  - US 🇺🇸 | @Raydikalx | 6E2BE7
-  - vless-1828374447
-  - vless-1831081766
-  - vmess-1833713781
-  - vless-1956781268
-  - vless-2062866806
-  - vless-2066166674
-  - vless-2077968283
-  - vless-2078999828
-  - trojan-2095953791
-  - vless-2097043275
-  - vless-2118578023
-  - vless-2124799659
-  - VLESS-3709ms-188
-  - 🇳🇱NL_9|2.4MB/s
-  - US 🇺🇸 | @Raydikalx | 1E134E
-  - US 🇺🇸 | @Raydikalx | D6B883
-  - vless-1889548557
-  - vless-2045031563
-  - vless-2053871139
-  - vless-2076883004
+  - 🇩🇪 德国 | DEU 5
+  - vless-1959048520
+  - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
+  - vmess-1854107786
+  - vless-2083718464
   - vless-2105432223
-  - vless-2123239233
-  - vless-2123239268
-  - vless-2123239244
-  - vless-2123239224
-  - '🇯🇵 日本 | JPN #1'
-  - US 🇺🇸 | @Raydikalx | 42F915
+  - vmess-1833713781
+  - ProxyRift 1137
+  - vless-2108104595
+  - vless-1853476976
+  - ProxyRift 1870
+  - ProxyRift 1953
+  - vless-1827151905
+  - vless-1853352965
+  - VMESS-3159ms-305
+  - 🇺🇸US_124_2@123
+  - vmess-2078922833
+  - vmess-2078922859
+  - ProxyRift 1184
+  - US 🇺🇸 | @Raydikalx | 1C78FA
+  - vless-2074061421
+  - vless-2078554950
+  - ProxyRift 1191
+  - ProxyRift 1756
+  - US 🇺🇸 | @Raydikalx | C7C3F2
+  - vmess-1827159661
+  - vmess-1994734443
+  - vless-2062872644
+  - ProxyRift 1188
+  - ProxyRift 1197
+  - ProxyRift 1826
+  - ProxyRift 1950
+  - ProxyRift 979
+  - vless-2118235935
+  - vless-1949090358
+  - vmess-2078451584
+  - vless-2078922825
+  - ProxyRift 561
+  - 🇺🇸US_115_2@114
+  - vless-1827152216
+  - vmess-1827157214
+  - vless-1848100138
+  - ProxyRift 1138
+  - ProxyRift 1325
+  - US 🇺🇸 | @Raydikalx | 931A2E
+  - vless-1827152240
+  - vless-1897614124
+  - vless-2113222071
+  - VLESS-3147ms-304
+  - VLESS-6495ms-331
+  - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 08F09E'
+  - youtube@资源分享师_65
+  - youtube@资源分享师_67
+  - shadowsocks-2066778717
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  - vless-2074081050
+  - ProxyRift 896
+  - youtube@资源分享师_280
+  - ProxyRift 1036
+  - vless-2129395268
+  - CA-CLEAN-281
+  - youtube@资源分享师_68
+  - vless-1853476971
+  - vless-1831073309
+  - vmess-2015427246
+  - vmess-2052898471
+  - vless-2080334975
+  - vless-2083717607
+  - vless-2111963135
+  - vless-2096253334
+  - ProxyRift 982
+  - ProxyRift 1200
+  - ProxyRift 1813
+  - 🇩🇪DE_16|2.7MB/s
+  - vless-1863476159
+  - vless-1992196513
+  - vless-1999605519
+  - vmess-2077392597
+  - vmess-2078922810
+  - vless-2086199040
+  - US 🇺🇸 | @Raydikalx | E75AED
+  - US 🇺🇸 | @Raydikalx | 952B1E
+  - vmess-1952992192
+  - vmess-2013875511
+  - vless-2089232085
+  - ProxyRift 337
+  - ProxyRift 1032
+  - youtube@资源分享师_290
+  - 🇳🇱 荷兰 | NLD 2
+  - vless-1827151453
+  - vless-1828654076
+  - vless-1942062249
+  - vless-2031987820
+  - vless-2072997695
+  - ProxyRift 1041
+  - ProxyRift 1873
+  - ProxyRift 1908
+  - 🇸🇬 新加坡 | SGP 6
+  - 🇺🇸 美国 | USA 4
+  - US 🇺🇸 | @Raydikalx | 9D6DC9
+  - vless-1827151558
+  - vless-1831081766
+  - vmess-2019979441
+  - vless-2080773077
+  - vless-2111963139
+  - VLESS-2189ms-286
+  - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
+  - ProxyRift 1039
+  - ProxyRift 1332
+  - youtube@资源分享师_02
+  - 🇺🇸 美国 | USA 10
+  - US 🇺🇸 | @Raydikalx | D5CC19
+  - vless-1828032680
+  - vless-1831066541
+  - vless-1831074722
+  - vless-1884660385
+  - vmess-1897614122
+  - vless-2086341570
+  - vless-2089215036
+  - vmess-2110445516
+  - vless-2115050081
+  - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-4'
+  - ProxyRift 1846
+  - ProxyRift 1949
+  - 🇸🇬[www.v2nodes.com] vless-SG-7...
+  - 🇺🇸 美国 | USA 12
+  - US 🇺🇸 | @Raydikalx | 7DA3D8
+  - US 🇺🇸 | @Raydikalx | F51238
+  - vless-1827962637
+  - vless-1835104654
+  - vless-2089233074
+  - vless-2110108131
+  - vless-2115050082
+  - VLESS-2395ms-293
+  - '[ts-sf-fly] US16'
+  - CA-CLEAN-280
+  - ProxyRift 559
+  - ProxyRift 1145
+  - ProxyRift 1192
+  - ProxyRift 1572
+  - 🇨🇴CO_06_2@5
+  - 🇸🇬[www.v2nodes.com] vless-SG-8...
+  - '🇺🇸 美国 | USA #15'
+  - 🇺🇸 美国 | USA 6
+  - 🇩🇪DE_3|3.2MB/s
+  - US 🇺🇸 | @Raydikalx | 85E676
+  - vless-1827151795
+  - vless-1955214760
+  - vless-1984946875
+  - vless-2076882997
+  - vless-2076883003
+  - vless-2083717676
+  - vless-2110638728
+  - vless-2111148362
+  - ProxyRift 1198
+  - ProxyRift 1869
+  - youtube@资源分享师_298
+  - youtube@资源分享师_309
+  - youtube@资源分享师_333
+  - vless-1831076395
+  - vless-1949090336
+  - vless-2072996736
+  - vless-2078922837
+  - vless-2112052621
+  - vless-2116291396
+  - VLESS-6286ms-330
+  - ProxyRift 714
+  - 🇸🇬[www.v2nodes.com] vless-SG-2...
+  - 🇺🇸 美国 | USA 15
+  - US 🇺🇸 | @Raydikalx | 9B8E38
+  - vmess-1827159639
+  - vless-1853491095
+  - vmess-1950777716
+  - vless-1963972088
+  - vmess-2025739214
+  - vless-2074021302
+  - vless-2074058435
+  - vless-2074348189
+  - vless-2089232086
+  - '[cbusifabcap-clashmeta] 🇦🇪AE_1|102KB/s|M003-260806'
+  - ProxyRift 268
+  - ProxyRift 1139
+  - ProxyRift 1193
+  - ProxyRift 1353
+  - youtube@资源分享师_11
+  - youtube@资源分享师_321
+  - youtube@资源分享师_328
+  - 🏁ZZ_129_2@128
+  - 🇯🇵[www.v2nodes.com] vless-JP-1...
   - vmess-1827157636
+  - vless-1831066830
+  - vless-2076883002
+  - vmess-2078922898
+  - vless-2097043275
+  - vless-2107748091
+  - vless-2110930818
+  - VLESS-2261ms-289
+  - ProxyRift 1180
+  - ProxyRift 1442
+  - US 🇺🇸 | @Raydikalx | 9F7566
+  - vless-1854335913
+  - vmess-1897614116
+  - vmess-2030844636
+  - vless-2074463383
+  - vless-2102552218
+  - vless-2110930816
+  - VLESS-2094ms-280
+  - ProxyRift 1122
+  - ProxyRift 1136
+  - ProxyRift 1866
+  - ProxyRift 1963
+  - youtube@资源分享师_312
+  - vless-2118235938
+  - CA 🇨🇦 | @Raydikalx | 5B1E52
+  - vless-1935807325
+  - vless-2093357371
+  - vless-2119892433
+  - VLESS-174ms-025
+  - ProxyRift 1812
+  - youtube@资源分享师_06
+  - youtube@资源分享师_297
+  - US 🇺🇸 | @Raydikalx | 2DA71D
+  - vless-1829720999
+  - vmess-1855820444
+  - vmess-2047547561
+  - vmess-2078922880
+  - vless-2089216038
+  - vless-2111148360
+  - vless-2118724916
+  - VLESS-5011ms-322
+  - ProxyRift 226
+  - ProxyRift 1829
+  - ProxyRift 1913
+  - vless-2102552220
+  - 🇱🇰[www.v2nodes.com] vless-LK-6...
+  - vless-1827152013
+  - vless-1828374596
+  - vless-1853969359
+  - vless-1853992565
+  - vless-1897614134
+  - vmess-1952992200
+  - vless-1956781259
+  - vmess-1976258889
+  - vless-1979727777
+  - vless-1992212496
+  - vmess-2079055939
+  - vmess-2090293549
+  - vless-2095954049
+  - '[cbusifabcap-uri] ❓Other_40|239KB/s|M003-260806'
+  - ProxyRift 1128
+  - ProxyRift 1141
+  - ProxyRift 1163
+  - ProxyRift 1176
+  - ProxyRift 1183
+  - ProxyRift 1946
+  - ProxyRift 1956
+  - '🇺🇸 美国 | USA #13'
+  - 🇩🇪 德国 | DEU 8
+  - vless-1827150430
+  - vless-1827151478
+  - vless-1853969345
+  - vless-1996190716
+  - vless-2013002114
+  - vless-2074021715
+  - vmess-2077392598
+  - vless-2077565816
+  - vless-2111963138
+  - '[cbusifabcap-uri] 🇹🇭TH_1|554KB/s|A004-260618'
+  - ProxyRift 895
+  - ProxyRift 1199
+  - ProxyRift 1945
+  - US 🇺🇸 | @Raydikalx | 028A48
+  - vmess-1938787731
+  - vmess-1961366609
+  - vless-2074401733
+  - vless-2117128082
+  - VLESS-3598ms-312
+  - ProxyRift 1868
+  - ProxyRift 1871
+  - youtube@资源分享师_293
+  - 🏳[www.v2nodes.com] trojan-
+  - vmess-1833713800
+  - vmess-1961366608
+  - vless-2074058373
+  - vless-2117887833
+  - AU-CLEAN-199
+  - ProxyRift 1129
+  - ProxyRift 1131
+  - ProxyRift 1948
+  - vless-1827152152
+  - vless-1827152273
+  - vmess-1827159496
+  - vless-1828374447
+  - trojan-2117888838
+  - ProxyRift 556
+  - ProxyRift 1865
+  - vless-2076882018
+  - US 🇺🇸 | @Raydikalx | 34F7FE
+  - vmess-2078922822
+  - vless-2096525122
 - name: PROXY
   type: select
   proxies:
