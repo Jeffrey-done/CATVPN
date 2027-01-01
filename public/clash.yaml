@@ -3,290 +3,189 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 US-43 | vless | 13ms
-  server: 2.27.197.1
+- name: ProxyRift 1408
+  type: http
+  server: 16.146.109.84
+  port: 3128
+- name: ProxyRift 1579
+  type: http
+  server: 34.221.124.45
+  port: 8090
+- name: ProxyRift 1600
+  type: http
+  server: 34.221.124.45
+  port: 31037
+- name: ProxyRift 1686
+  type: http
+  server: 16.146.109.84
+  port: 8080
+- name: ProxyRift 1578
+  type: http
+  server: 34.221.124.45
+  port: 8095
+- name: US 🇺🇸 | @Raydikalx | 879454
+  server: 54.148.89.32
   port: 443
-  udp: true
   type: vless
-  network: tcp
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  tls: true
-  servername: 1.1.1.1
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-- cipher: aes-256-gcm
-  name: shadowsocks-2221089920
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.232
-  type: ss
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
   udp: true
-- name: 🇩🇪 DE-01 | vless | 6ms
-  server: 195.137.226.32
-  port: 443
-  udp: true
-  type: vless
-  network: splithttp
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
   tls: true
-  servername: nevra.netvia.ir
+  servername: aws27-a0b2.ir-learn.com
   client-fingerprint: chrome
-- name: ProxyRift 1736
-  type: vless
-  server: 173.232.182.52
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 US-36 | trojan | 6ms
-  server: 66.179.48.88
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+    headers:
+      Host: aws27-a0b2.ir-learn.com
+- name: vless-2216410071
+  network: ws
   port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: dns68
+  server: 44.227.253.200
+  servername: aws99-11a7.ir-learn.com
+  skip-cert-verify: false
   tls: true
-  servername: trojan.putata.us.kg
-  client-fingerprint: randomized
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: trojan.putata.us.kg
-- name: ProxyRift 1136
   type: vless
-  server: 173.232.182.88
-  port: 52014
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US 🇺🇸 | @Raydikalx | D96437
-  server: 173.232.182.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-17 | vless | 6ms
-  server: 208.103.161.32
-  port: 2053
-  udp: true
+  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
+- name: ProxyRift 1409
+  type: http
+  server: 16.146.109.84
+  port: 21295
+- name: 🇺🇸 美国 | USA 7
+  server: 172.66.0.1
+  port: 443
   type: vless
-  network: ws
-  uuid: 1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
+  uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
   tls: true
-  servername: sni.111000.dynv6.net
+  servername: jlq1991.pages.dev
   client-fingerprint: chrome
+  network: ws
   ws-opts:
-    path: /?ed
+    path: /?ed=2048
     headers:
-      Host: sni.111000.dynv6.net
+      Host: jlq1991.pages.dev
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2190421544
+  name: vless-2217153224
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.52
+  server: 15.204.108.116
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: vless-2232823906
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2220694129
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 15.204.107.31
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: ProxyRift 1211
+  type: vless
+  server: 15.204.97.216
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: random
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: vless-2225901627
   network: ws
   port: 443
-  server: 104.18.8.55
+  server: 104.18.99.69
   servername: xx.jimobenpao.com
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: US 🇺🇸 | @Raydikalx | 3A1EE5
-  server: 173.232.182.153
+- name: 美国845
+  server: 15.204.109.149
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: CN-02
-  type: vless
-  server: 188.114.99.0
+- name: ProxyRift 320
+  type: vmess
+  server: 15.204.107.31
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2224993594
+  network: tcp
+  port: 1270
+  server: 15.204.107.31
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2227838233
+  network: tcp
+  port: 1270
+  server: 15.204.106.100
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vless-2245574752
+  network: ws
   port: 443
-  uuid: 9983627b-bb13-483d-b789-05024496a239
-  udp: true
-  tls: true
-  servername: tjc.ensf.top
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /api/v1/tjc_payment_intent
-    headers:
-      Host: tjc.ensf.top
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2182401215
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2181614403
-  network: tcp
-  port: 11371
-  server: 173.232.182.87
-  servername: xmfhlpy.com
+  server: 104.25.124.194
+  servername: xx.jimobenpao.com
   skip-cert-verify: false
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2182401205
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.97
-  servername: cloudflare.com
-  tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: ProxyRift 007
-  type: vmess
-  server: 173.232.182.26
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1735
-  type: vless
-  server: 173.232.182.106
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸US_591 ⇽中转_2@590
-  server: 173.232.182.161
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇺🇸US_539_2@538
+  server: 172.67.190.164
   type: vmess
   country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
-  network: raw
+  network: ws
+  servername: guanwang.awsno.com
   http-opts: {}
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 9D1C60
-  server: 173.232.182.180
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2207437922
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.135
-  type: ss
-  udp: true
-- name: 🇺🇸US_627 ⇽中转_2@626
-  server: 173.232.182.42
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: DE 🇩🇪 | @Raydikalx | D662DE
-  server: 188.114.97.6
-  port: 2083
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  network: ws
   ws-opts:
-    path: /
+    path: /hls/cctv5phd.m3u8
     headers:
-      Host: site.check-looks.space
-- name: ProxyRift 599
-  type: vmess
-  server: 173.232.182.42
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2199902194
-  network: tcp
-  port: 1270
-  server: 173.232.182.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: shadowsocks-2200069459
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.135.114
-  type: ss
-  udp: true
-- name: 🇺🇸US_562 ⇽中转_2@561
-  server: 172.64.229.21
+      HOST: guanwang.awsno.com
+- name: 🇺🇸US_574 ⇽中转_2@573
+  server: 172.66.0.1
   type: vmess
   country: 🇺🇸US
   port: 443
@@ -303,289 +202,134 @@ proxies:
     path: /ws
     headers:
       HOST: vmess.lbw666.dpdns.org
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2207631693
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.106
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | 84719E
-  server: 173.232.182.117
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 123
-  type: vmess
-  server: 173.232.182.62
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2220824259
-  network: raw
-  port: 11371
-  server: 173.232.182.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyRift 1079
-  type: ss
-  server: 38.68.134.131
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2183403558
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.88
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2208034516
-  network: tcp
-  port: 1270
-  server: 173.232.182.71
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🏳[www.v2nodes.com] vless- #1'
-  network: ws
-  port: 443
-  server: 104.21.46.87
-  servername: lunex.zonexbest.xyz
-  tls: true
-  type: vless
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  ws-opts:
-    headers:
-      Host: lunex.zonexbest.xyz
-    path: /Lunex
-- name: ProxyRift 588
-  type: vmess
-  server: 188.114.96.3
+- name: US 🇺🇸 | @Raydikalx | 9494E3
+  server: 45.131.4.255
   port: 8443
-  udp: true
+  type: vmess
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
+  udp: true
   tls: true
   servername: v2ray1.dozapp.xyz
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
+- name: 美国1097
+  server: 15.204.106.185
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- cipher: aes-256-gcm
+  name: shadowsocks-2217880062
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.107.31
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2217153219
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 15.204.106.176
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: ws
+  port: 443
+  server: 45.135.235.1
+  servername: permskiykray.click
+  tls: true
+  type: vless
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  ws-opts:
+    headers:
+      Host: permskiykray.click
+    path: /
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  network: ws
+  port: 443
+  server: 104.19.0.1
+  servername: orc.a56.me
+  tls: true
+  type: vless
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  ws-opts:
+    headers:
+      Host: orc.a56.me
+    path: /cdnws
+- name: US 🇺🇸 | @Raydikalx | 39BCBB
+  server: 188.114.96.3
+  port: 443
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: ProxyRift 319
+  type: vmess
+  server: 15.204.106.185
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-1853341506
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.216
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - alterId: 0
   cipher: auto
-  name: vmess-2196892305
+  name: vmess-2217453053
   network: tcp
   port: 1270
-  server: 173.232.182.62
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸US_604 ⇽中转_2@603
-  server: 173.232.182.78
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 US-47 | trojan | 6ms
-  server: 192.0.54.221
-  port: 2083
-  udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: epccj.ambercc.filegear-sg.me
-  client-fingerprint: randomized
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: epccj.ambercc.filegear-sg.me
-- name: 🇺🇸 US-48 | trojan | 6ms
-  server: 192.200.160.109
-  port: 8443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: ngepy.ambercc.filegear-sg.me
-- name: ProxyRift 1060
-  type: vless
-  server: 173.232.182.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2187414078
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: vless-2230567728
-  network: ws
-  port: 443
-  server: 104.17.135.4
-  servername: xx.jimobenpao.com
+  server: 15.204.109.149
+  servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇺🇸 US-28 | trojan | 6ms
-  server: 192.0.54.184
-  port: 443
-  udp: true
-  type: trojan
-  network: tcp
-  password: 6884d714-d3c4-4b49-aa20-767ea92837d6
-  tls: true
-  servername: icecream.955850.xyz
-- name: 🇺🇸 US-46 | trojan | 6ms
-  server: 161.145.150.29
-  port: 2083
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epcca.ambercc.filegear-sg.me
-- name: ProxyRift 622
   type: vmess
-  server: 173.232.182.15
-  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 658
-  type: vmess
-  server: 173.232.182.123
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸US_593 ⇽中转_2@592
-  server: 173.232.182.15
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | F642DA
-  server: 188.114.99.137
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: ProxyRift 115
-  type: vmess
-  server: 173.232.182.114
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2201148436
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.133
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇨🇴CO_11_2@10
+- name: 🇨🇴CO_13_2@12
   server: 188.114.99.137
   type: vmess
   country: 🇨🇴CO
@@ -603,1706 +347,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       HOST: guanwang.awsno.com
-- name: 🇺🇸 US-51 | trojan | 6ms
-  server: 199.34.228.190
-  port: 2083
-  udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: ngepx.ambercc.filegear-sg.me
-  ws-opts:
-    path: /
-    headers:
-      Host: ngepx.ambercc.filegear-sg.me
-- name: 🇺🇸 US-74 | vless | 6ms
-  server: 45.40.149.50
-  port: 8880
-  udp: true
-  type: vless
-  network: ws
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    path: '%2F'
-    headers:
-      Host: vms.lifetime39.workers.dev
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2198262152
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2171698322
-  network: tcp
-  port: 11371
-  server: 173.232.182.123
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2199628359
-  network: tcp
-  port: 1270
-  server: 173.232.182.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyRift 1031
-  type: vless
-  server: 90.98.8.171
-  port: 443
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
-  tls: true
-  servername: google.com
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: abigail.global.ssl.fastly.net
-    mode: auto
-- cipher: aes-256-gcm
-  name: shadowsocks-2172055606
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.29
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2185170896
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: ProxyRift 567
-  type: vmess
-  server: 173.232.182.177
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2202676490
-  network: raw
-  port: 11371
-  server: 173.232.182.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2194973277
-  network: tcp
-  port: 11371
-  server: 173.232.182.177
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸US_563 ⇽中转_2@562
-  server: 173.232.182.69
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  network: ws
-  port: 443
-  server: 45.135.235.1
-  servername: permskiykray.click
-  tls: true
-  type: vless
-  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
-  ws-opts:
-    headers:
-      Host: permskiykray.click
-    path: /
-- name: 🇺🇸US_583 ⇽中转_2@582
-  server: 173.232.182.60
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_610 ⇽中转_2@609
-  server: 173.232.182.33
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: raw
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸US_639 ⇽中转_2@638
-  server: 173.232.182.107
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 513E98
-  server: 173.232.182.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 111
-  type: vmess
-  server: 173.232.182.152
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1021
-  type: vless
-  server: 173.232.182.160
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2184079228
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | 505053
-  server: 173.232.182.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | C4B6C9
-  server: 173.232.182.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | A38D49
-  server: 173.232.182.33
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: 🇺🇸 US-40 | vless | 8ms
-  server: 130.250.137.184
-  port: 443
-  udp: true
-  type: vless
-  network: xhttp
-  uuid: 53594aba-9128-4b89-b7c8-43f04dda950b
-  tls: true
-  servername: up.arvanpc.site
-  client-fingerprint: firefox
-- name: 🇺🇸 US-53 | trojan | 6ms
-  server: 199.34.228.50
-  port: 2053
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: ngepx.ambercc.filegear-sg.me
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2183557988
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.169
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸 US-20 | vless | 6ms
-  server: 192.0.63.61
-  port: 2083
-  udp: true
-  type: vless
-  network: ws
-  uuid: '@V2ConfigPro'
-  tls: true
-  servername: twotwoirvz.dpdns.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: '%2F'
-    headers:
-      Host: twotwoirvz.dpdns.org
-- name: 🇺🇸 US-60 | vless | 6ms
-  server: 209.94.90.201
-  port: 2083
-  udp: true
-  type: vless
-  network: ws
-  uuid: a6ad7987-f17e-41fa-a752-72db9a725eb2
-  tls: true
-  servername: vipfree.dr-ping.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-- name: ProxyRift 109
-  type: vmess
-  server: 173.232.182.53
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2194603054
-  network: tcp
-  port: 11371
-  server: 173.232.182.159
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸US_615 ⇽中转_2@614
-  server: 173.232.182.105
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇬[www.v2nodes.com] vless-SG-7...
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: 🇩🇪DE_8|1.6MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: US 🇺🇸 | @Raydikalx | 028A48
-  server: guanwang.awsno.com
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- name: 🇺🇸 US-54 | trojan | 6ms
-  server: 63.141.128.66
-  port: 2087
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epmf.ambercc.filegear-sg.me
-- name: ProxyRift 099
-  type: vmess
-  server: 173.232.182.134
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 105
-  type: vmess
-  server: 173.232.182.105
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1062
-  type: vless
-  server: 173.232.182.178
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 101
-  type: ss
-  server: 107.174.178.50
-  port: 10093
-  cipher: aes-128-gcm
-  password: zbks5bFgbYeSpZyEQ6QY0Xiw
-  udp: true
-- name: ProxyRift 131
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2212422775
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.61
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2205462811
-  network: tcp
-  port: 1270
-  server: 173.232.182.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2189841637
-  network: tcp
-  port: 1270
-  server: 173.232.182.152
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2194973250
-  network: tcp
-  port: 1270
-  server: 173.232.182.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: shadowsocks-2170854277
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.69
-  type: ss
-  udp: true
-- name: vless-2245574752
-  network: ws
-  port: 443
-  server: 104.25.124.194
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇹🇭[www.v2nodes.com] vless-TH-1...
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  servername: aisplay.ais.co.th
-  tls: false
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- name: US 🇺🇸 | @Raydikalx | EC49ED
-  server: 173.232.182.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: 🇺🇸 US-50 | trojan | 6ms
-  server: 199.34.228.178
-  port: 8443
-  udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: epccj.ambercc.filegear-sg.me
-  client-fingerprint: randomized
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: epccj.ambercc.filegear-sg.me
-- alterId: 0
-  cipher: auto
-  name: vmess-2205946195
-  network: tcp
-  port: 1270
-  server: 173.232.182.53
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2200903985
-  network: tcp
-  port: 1270
-  server: 173.232.182.179
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2227339970
-  network: raw
-  port: 11371
-  server: 173.232.182.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 09E5A3
-  server: 167.88.62.67
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-05 | vless | 6ms
-  server: 129.6.29.255
-  port: 443
-  udp: true
-  type: vless
-  network: ws
-  uuid: 19804f6b-3661-4eca-b294-ba37196dab5b
-  tls: true
-  servername: graph.instagram.com.cyylr.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-tksi
-    headers:
-      Host: graph.instagram.com.cyylr.eu.cc
-- name: 🇺🇸 US-14 | vless | 6ms
-  server: 72.167.25.253
-  port: 2096
-  udp: true
-  type: vless
-  network: ws
-  uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
-  tls: true
-  servername: gaosir.unfeeling.sbs
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Telegramsecurity=tls
-    headers:
-      Host: gaosir.unfeeling.sbs
-- name: ProxyRift 034
-  type: vmess
-  server: 173.232.182.179
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1746
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: vmess-2183720988
-  network: tcp
-  port: 11371
-  server: 173.232.182.96
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2183387186
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.97
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2181578557
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2183388560
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸US_622 ⇽中转_2@621
-  server: 173.232.182.132
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  network: ws
-  port: 443
-  server: 104.19.0.1
-  servername: orc.a56.me
-  tls: true
-  type: vless
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-  ws-opts:
-    headers:
-      Host: orc.a56.me
-    path: /cdnws
-- name: DE 🇩🇪 | @Raydikalx | CB7DAC
-  server: 172.67.247.113
-  port: 2083
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: site.check-looks.space
-- name: US 🇺🇸 | @Raydikalx | 1C1A62
-  server: 167.88.62.7
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-34 | trojan | 6ms
-  server: 165.215.250.14
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: humanity
-  tls: true
-  servername: www.calmlunch.com
-  ws-opts:
-    path: /assignment
-- name: 🇺🇸 US-52 | trojan | 6ms
-  server: 199.34.228.191
-  port: 2096
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: agepj.ambercc.filegear-sg.me
-- name: ProxyRift 1747
-  type: vless
-  server: 173.232.182.16
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: vless-2230567719
-  network: ws
-  port: 443
-  server: 172.64.145.58
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇩🇪DE_7|3.6MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸 US-41 | trojan | 7ms
-  server: 198.62.62.23
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: humanity
-  tls: true
-  servername: www.calmlunch.com
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.calmlunch.com
-- name: US 🇺🇸 | @Raydikalx | 0DA704
-  server: 173.232.182.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 1553
-  type: trojan
-  server: 104.21.13.111
-  port: 443
-  udp: true
-  password: SvCfTrojanbcdd0a945ddc
-  tls: true
-  servername: proxy.csctvawtfagent.com
-  network: ws
-  ws-opts:
-    path: /trojan-cf
-    headers:
-      Host: proxy.csctvawtfagent.com
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2183620471
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2198262146
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.70
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸 US-27 | trojan | 6ms
-  server: 160.79.105.220
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: 6884d714-d3c4-4b49-aa20-767ea92837d6
-  tls: true
-  servername: icecream.955850.xyz
-  ws-opts:
-    path: /proxyip=160.79.105.220:443
-- name: US-30
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: 'ProxyRift 101 #2'
-  type: vmess
-  server: 173.232.182.150
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 558
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: vmess-2203622482
-  network: tcp
-  port: 11371
-  server: 173.232.182.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 US-61 | vless | 6ms
-  server: 209.94.90.47
-  port: 2083
-  udp: true
-  type: vless
-  network: ws
-  uuid: a6ad7987-f17e-41fa-a752-72db9a725eb2
-  tls: true
-  servername: vipfree.dr-ping.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-- name: 🇺🇸 US-18 | vless | 6ms
-  server: 208.103.161.33
-  port: 2053
-  udp: true
-  type: vless
-  network: ws
-  uuid: 1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
-  tls: true
-  servername: sni.111000.dynv6.net
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: sni.111000.dynv6.net
-- name: 🇺🇸 US-19 | vless | 6ms
-  server: 208.103.161.33
-  port: 2053
-  udp: true
-  type: vless
-  network: ws
-  uuid: 1a25f8ad-cad2-4e93-b5bf-34e42bcac02a
-  tls: true
-  servername: sni.111000.dynv6.net
-  ws-opts:
-    path: /
-    headers:
-      Host: sni.111000.dynv6.net
-- name: 🇺🇸 US-33 | trojan | 6ms
-  server: 130.250.137.171
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: humanity
-  tls: true
-  servername: www.ignitelimit.com
-  ws-opts:
-    path: '%2Fassignment'
-- name: 🇺🇸 US-49 | trojan | 6ms
-  server: 192.200.160.169
-  port: 2096
-  udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: ngepy.ambercc.filegear-sg.me
-  ws-opts:
-    path: /
-    headers:
-      Host: ngepy.ambercc.filegear-sg.me
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2188811115
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.151
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2182429450
-  network: tcp
-  port: 11371
-  server: 173.232.182.150
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: vless-2239569116
-  network: ws
-  port: 443
-  server: 172.64.156.164
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- cipher: aes-256-gcm
-  name: shadowsocks-2178649052
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.45
-  type: ss
-  udp: true
-- name: SG 🇸🇬 | @Raydikalx | EB7A30
-  server: 8.6.112.86
-  port: 2096
-  type: vless
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  udp: true
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: specialforces.asia
-- name: 🇺🇸 US-44 | trojan | 6ms
-  server: 135.84.73.238
-  port: 2096
-  udp: true
-  type: trojan
-  network: tcp
-  password: 5a2c16f9
-  tls: true
-  servername: snippets.kkii.eu.org
-- name: CN-01
-  type: vless
-  server: 104.16.115.81
-  port: 8443
-  uuid: 9983627b-bb13-483d-b789-05024496a239
-  tls: true
-  servername: tjc.ensf.top
-  alpn:
-  - h2
-  network: ws
-  ws-opts:
-    path: /api/v1/tjc_payment_intent
-    headers:
-      Host: tjc.ensf.top
-- name: ProxyRift 634
-  type: vless
-  server: 173.232.182.142
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: shadowsocks-2208015672
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.108
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909849
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.120
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2184409433
-  network: tcp
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US 🇺🇸 | @Raydikalx | 434118
-  server: 173.232.182.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | E46FCF
-  server: 173.232.182.24
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: 🇺🇸 US-30 | trojan | 6ms
-  server: 199.231.45.35
-  port: 443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: agepn.ambercc.filegear-sg.me
-- name: ProxyRift 108
-  type: vmess
-  server: 173.232.182.51
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 557
-  type: vmess
-  server: 172.67.190.164
-  port: 443
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2198004151
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.142
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸US_544_2@543
-  server: 172.67.190.164
-  type: vmess
-  country: 🇺🇸US
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      HOST: guanwang.awsno.com
-- name: 🇺🇸 US-42 | trojan | 7ms
-  server: 192.0.54.7
-  port: 443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epccn.ambercc.filegear-sg.me
-- alterId: 0
-  cipher: auto
-  name: vmess-2196892281
-  network: tcp
-  port: 11371
-  server: 173.232.182.51
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909779
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.39
-  type: ss
-  udp: true
-- name: 🇺🇸 US-37 | vless | 8ms
-  server: 166.62.104.61
-  port: 2096
-  udp: true
-  type: vless
-  network: ws
-  uuid: 12345678-1234-1234-1234-123456789123
-  tls: true
-  servername: vless.hubp.de
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /snippets
-    headers:
-      Host: vless.hubp.de
-- name: ProxyRift 113
-  type: vmess
-  server: 173.232.182.17
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: US 🇺🇸 | @Raydikalx | B14B38
-  server: 173.232.182.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- name: ProxyRift 866
-  type: vless
-  server: 173.232.182.169
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 948
-  type: vless
-  server: 173.232.182.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  encryption: none
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: vless-2237389088
-  network: ws
-  port: 443
-  server: 104.17.148.16
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2181369953
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.169
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸US_28|1.1MB/s|R002-260618
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: US 🇺🇸 | @Raydikalx | 982629
-  server: 173.232.182.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: ProxyRift 106
-  type: vmess
-  server: 173.232.182.143
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2186803448
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸US_621 ⇽中转_2@620
-  server: 173.232.182.6
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | AFB3C9
-  server: 173.232.182.170
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: US 🇺🇸 | @Raydikalx | E4BC7C
-  server: 173.232.182.35
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: 🇺🇸 US-08 | vless | 7ms
-  server: 216.24.57.6
-  port: 443
-  udp: true
-  type: vless
-  network: ws
-  uuid: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
-  tls: true
-  servername: aquilacalyx.qzz.io
-  ws-opts:
-    path: /168.138.171.70=23280
-    headers:
-      Host: aquilacalyx.qzz.io
-- name: 🇺🇸 US-26 | trojan | 6ms
-  server: 160.79.105.169
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: 6884d714-d3c4-4b49-aa20-767ea92837d6
-  tls: true
-  servername: icecream.955850.xyz
-  ws-opts:
-    path: /
-    headers:
-      Host: icecream.955850.xyz
-- name: 🇺🇸 US-29 | trojan | 6ms
-  server: 161.145.150.14
-  port: 443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: agepy.ambercc.filegear-sg.me
-- name: '[US] FV-01 static #2'
-  type: ss
-  server: 108.181.88.2
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6yzcGxLalx0T
-  udp: true
-- name: ProxyRift 561
-  type: ss
-  server: 167.88.62.4
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'ProxyRift 109 #2'
-  type: vless
-  server: 38.180.90.30
-  port: 443
-  udp: true
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: 1f0edd3675488f96
-- alterId: 0
-  cipher: auto
-  name: vmess-2192400591
-  network: tcp
-  port: 11371
-  server: 173.232.182.141
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2208518809
-  network: raw
-  port: 1270
-  server: 173.232.182.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2197800910
-  network: raw
-  port: 1270
-  server: 173.232.182.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2183283529
-  network: raw
-  port: 11371
-  server: 173.232.182.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US 🇺🇸 | @Raydikalx | C84AB5
-  server: 173.232.182.171
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2181972850
-  network: tcp
-  port: 1270
-  server: 173.232.182.143
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
-  network: ws
-  port: 443
-  server: 104.17.74.134
-  servername: s2.subs.ccwu.cc
-  tls: true
-  type: vless
-  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
-  ws-opts:
-    headers:
-      Host: s2.subs.ccwu.cc
-    path: /?ed=2048fp=chrome
-- name: US 🇺🇸 | @Raydikalx | F26EF1
-  server: 173.232.182.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 600
-  type: vmess
-  server: 173.232.182.98
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 889
-  type: vmess
-  server: 173.232.182.35
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸US_611 ⇽中转_2@610
-  server: 173.232.182.168
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-- name: DE 🇩🇪 | @Raydikalx | 0B657D
-  server: 188.114.99.137
-  port: 2083
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: '%25'
-    headers:
-      Host: site.check-looks.space
-- name: ProxyRift 597
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 602
-  type: vmess
-  server: 173.232.182.141
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: shadowsocks-2208264285
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.126
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2185151851
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.178
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | 1911D6
-  server: 173.232.182.144
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-15 | vless | 6ms
-  server: 192.169.223.61
-  port: 2096
-  udp: true
-  type: vless
-  network: ws
-  uuid: 12345678-1234-1234-1234-123456789123
-  tls: true
-  servername: vless.hubp.de
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /snippets
-    headers:
-      Host: vless.hubp.de
-- name: 🇺🇸 US-16 | vless | 6ms
-  server: 160.153.1.9
-  port: 2053
-  udp: true
-  type: vless
-  network: grpc
-  uuid: 973942c1-c029-49b6-8786-a23dd9533592
-  tls: true
-  servername: flnewconect3.fragmentscan.xyz
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-- name: ProxyRift 023
-  type: vless
-  server: 173.232.182.133
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸US_658 ⇽中转_2@657
+- name: 🇺🇸US_653 ⇽中转_2@652
   server: 104.17.77.77
   type: vmess
   country: 🏁ZZ
@@ -2320,128 +365,119 @@ proxies:
     path: /lMnsZUN4/
     headers:
       HOST: v2ray1.dozapp.xyz
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
+- name: 美国854
+  server: 15.204.108.107
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 🇺🇸 | @Raydikalx | 304E82
-  server: 173.232.182.125
-  port: 1270
+- name: ProxyRift 013
   type: vmess
+  server: 15.204.108.116
+  port: 1270
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  udp: true
   tls: true
   servername: xmfhlpy.com
+- name: ProxyRift 822
+  type: vless
+  server: 104.18.41.45
+  port: 2083
+  udp: true
+  uuid: 87118a66-c7f8-42d2-80af-bcff9c4ffc90
+  encryption: mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY
+  tls: true
+  servername: rnus1.466688.xyz
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /secure-xhttp?https://t.me/QiangLieTuiJian
+    host: rnus1.466688.xyz
+- name: ProxyRift 1215
+  type: vless
+  server: 15.204.97.219
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: ProxyRift 1990
+  type: vless
+  server: 15.204.106.176
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1998
+  type: vless
+  server: 15.204.107.31
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2235847935
   network: tcp
-- name: 🇺🇸 US-35 | trojan | 6ms
-  server: 165.215.250.14
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: humanity
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 15.204.108.107
+  servername: cloudflare.com
   tls: true
-  servername: www.ignitelimit.com
-  ws-opts:
-    path: '%2Fassignment'
-- name: 🇺🇸 US-62 | trojan | 7ms
-  server: 135.84.74.27
-  port: 8443
+  type: vless
   udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: epccj.ambercc.filegear-sg.me
-  client-fingerprint: randomized
-  ws-opts:
-    path: /?ed=2560&proxyip=ts.hpc.tw
-    headers:
-      Host: epccj.ambercc.filegear-sg.me
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: vmess-2211773151
-  network: raw
+  name: vmess-2217453055
+  network: tcp
   port: 1270
-  server: 173.232.182.26
+  server: 15.204.106.185
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US 🇺🇸 | @Raydikalx | F8168E
-  server: 38.68.134.139
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE-02 | vless | 6ms
-  server: 195.137.226.32
-  port: 443
-  udp: true
-  type: vless
-  network: xhttp
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
-  tls: true
-  servername: nevra.netvia.ir
-  client-fingerprint: chrome
-- name: 🇺🇸 US-45 | trojan | 6ms
-  server: 130.250.137.63
-  port: 2083
-  udp: true
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: vmess-2217453013
   network: tcp
-  password: Aimer
-  tls: true
-  servername: epccd.ambercc.filegear-sg.me
-- name: ProxyRift 018
-  type: vmess
-  server: 173.232.182.125
   port: 1270
+  server: 15.204.106.176
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 110
-  type: vmess
-  server: 173.232.182.89
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2182420431
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.79
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: shadowsocks-2205942985
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.18.231.123
-  type: ss
-  udp: true
 - name: vless-2243735688
   network: ws
   port: 443
@@ -2462,21 +498,2330 @@ proxies:
   type: vless
   udp: true
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: vless-2225901627
+- name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
   network: ws
   port: 443
-  server: 104.18.99.69
+  server: 104.17.74.134
+  servername: s2.subs.ccwu.cc
+  tls: true
+  type: vless
+  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
+  ws-opts:
+    headers:
+      Host: s2.subs.ccwu.cc
+    path: /?ed=2048fp=chrome
+- name: DE 🇩🇪 | @Raydikalx | CB7DAC
+  server: 172.67.247.113
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: JP 🇯🇵 | @Raydikalx | 945699
+  server: 104.18.42.54
+  port: 2083
+  type: vless
+  uuid: 71b53db7-623c-422b-a222-6e474b71a619
+  udp: true
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY
+  servername: rnus1.466688.xyz
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /secure-xhttp?https://t.me/QiangLieTuiJian
+    host: rnus1.466688.xyz
+- name: DE 🇩🇪 | @Raydikalx | 02CC50
+  server: 188.114.99.137
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: US 🇺🇸 | @Raydikalx | B5E24A
+  server: 15.204.97.219
+  port: 23576
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | 09CFBA
+  server: 172.67.156.116
+  port: 443
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: JP 🇯🇵 | @Raydikalx | 6A4052
+  server: 188.114.99.137
+  port: 8443
+  type: vless
+  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  udp: true
+  tls: true
+  servername: sync.2ml.bid
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-direct
+- name: JP 🇯🇵 | @Raydikalx | A957A8
+  server: 188.114.97.6
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: US 🇺🇸 | @Raydikalx | C40235
+  server: 172.67.187.145
+  port: 80
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 巴西2
+  type: vless
+  network: ws
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: ''
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+- name: 美国1246
+  type: vless
+  server: 54.148.89.32
+  port: 443
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  udp: true
+  network: ws
+  tls: true
+  servername: aws27-a0b2.ir-learn.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+    headers:
+      Host: ''
+- name: ProxyRift 825
+  type: vless
+  server: 172.64.146.211
+  port: 2083
+  udp: true
+  uuid: 71b53db7-623c-422b-a222-6e474b71a619
+  encryption: mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY
+  tls: true
+  servername: rnus1.466688.xyz
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /secure-xhttp?https://t.me/QiangLieTuiJian
+    host: rnus1.466688.xyz
+- name: ProxyRift 1996
+  type: vless
+  server: 15.204.108.107
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: random
+  name: vless-2215356613
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc
+    short-id: c9
+  server: 15.204.73.189
+  servername: hive.codes
+  tls: true
+  type: vless
+  udp: true
+  uuid: a061d5a3-c962-4d05-978d-b3e14d667165
+- name: vless-2230567719
+  network: ws
+  port: 443
+  server: 172.64.145.58
   servername: xx.jimobenpao.com
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇺🇸US_595 ⇽中转_2@594
-  server: 173.232.182.98
+- name: ProxyPool | 🇺🇸 美国 | USA 9
+  server: 104.17.139.129
+  port: 443
+  type: vless
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
+  tls: true
+  alpn:
+  - http/1.1
+  servername: magic-c1j.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: magic-c1j.pages.dev
+  udp: true
+- name: SG 🇸🇬 | @Raydikalx | 81BEEC
+  server: 188.114.99.137
+  port: 2096
+  type: vless
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: JP 🇯🇵 | @Raydikalx | 9885E3
+  server: 104.21.76.96
+  port: 443
+  type: vless
+  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  udp: true
+  tls: true
+  servername: sync.2ml.bid
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-direct
+- name: ProxyRift 816
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+- name: ProxyRift 823
+  type: vless
+  server: 104.21.56.202
+  port: 2083
+  udp: true
+  uuid: 87118a66-c7f8-42d2-80af-bcff9c4ffc90
+  encryption: mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY
+  tls: true
+  servername: rnus1.466688.xyz
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /secure-xhttp?https://t.me/QiangLieTuiJian
+    host: rnus1.466688.xyz
+- name: ProxyRift 1985
+  type: vless
+  server: 15.204.106.185
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1988
+  type: vless
+  server: 15.204.108.116
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸US_544 ⇽中转_2@543
+  server: 172.64.229.21
   type: vmess
   country: 🇺🇸US
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /ws
+    headers:
+      HOST: vmess.lbw666.dpdns.org
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 104.18.86.131
+  port: 443
+  type: vmess
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  servername: rn.cc1209.sryze.cc
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: rn.cc1209.sryze.cc
+  udp: true
+- name: 🇺🇸 美国 | USA 20
+  server: 104.19.60.16
+  port: 443
+  type: vmess
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  alterId: 0
+  cipher: auto
+  tls: true
+  alpn:
+  - ''
+  skip-cert-verify: true
+  servername: rn.cc1209.sryze.cc
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: rn.cc1209.sryze.cc
+  udp: true
+- name: CN-01
+  type: vless
+  server: 104.17.162.248
+  port: 8443
+  uuid: 9983627b-bb13-483d-b789-05024496a239
+  udp: true
+  tls: true
+  servername: tjc.ensf.top
+  alpn:
+  - h2
+  network: ws
+  ws-opts:
+    path: /api/v1/tjc_payment_intent
+    headers:
+      Host: tjc.ensf.top
+- name: 美国844
+  server: 15.204.108.116
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国846
+  server: 15.204.106.165
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ProxyRift 321
+  type: vmess
+  server: 15.204.109.149
   port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 322
+  type: vmess
+  server: 15.204.106.100
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 323
+  type: vmess
+  server: 15.204.106.167
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 821
+  type: vless
+  server: 172.67.190.141
+  port: 2083
+  udp: true
+  uuid: 87118a66-c7f8-42d2-80af-bcff9c4ffc90
+  encryption: mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY
+  tls: true
+  servername: rnus1.466688.xyz
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /secure-xhttp?https://t.me/QiangLieTuiJian
+    host: rnus1.466688.xyz
+- alterId: 0
+  cipher: auto
+  name: vmess-2175263148
+  network: raw
+  port: 11371
+  server: 188.208.51.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2212588338
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2211773144
+  network: tcp
+  port: 1270
+  server: 188.208.51.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2193756735
+  network: tcp
+  port: 1270
+  server: 173.232.201.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vless-2237389088
+  network: ws
+  port: 443
+  server: 104.17.148.16
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: SG 🇸🇬 | @Raydikalx | 4B3A31
+  server: 172.66.40.229
+  port: 2096
+  type: vless
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: US 🇺🇸 | @Raydikalx | 419418
+  server: 151.101.1.242
+  port: 443
+  type: vless
+  uuid: 0d03e44f-f60f-41b6-8ad7-13445af164fd
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: US 🇺🇸 | @Raydikalx | 028A48
+  server: guanwang.awsno.com
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+- name: US 🇺🇸 | @Raydikalx | C6BB00
+  server: 104.18.19.2
+  port: 8443
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: ProxyRift 327
+  type: vmess
+  server: 15.204.106.176
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1811
+  type: vless
+  server: 15.204.73.189
+  port: 45515
+  udp: true
+  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
+  tls: true
+  servername: google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
+    short-id: b8
+- name: ProxyRift 007
+  type: vless
+  server: 151.101.129.242
+  port: 443
+  udp: true
+  uuid: 7e8d6cdc-794e-4bfb-bda7-6d9be6a71435
+  encryption: none
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- client-fingerprint: firefox
+  name: vless-2243484547
+  network: grpc
+  port: 8443
+  reality-opts:
+    public-key: tICt4RT_Rw9KAU8hIf05_fzAMZnfUUyMfE-Ept6zcBY
+    short-id: ''
+  server: 140.235.169.9
+  servername: www.lenovo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
+- alterId: 0
+  cipher: auto
+  name: vmess-2170337378
+  network: tcp
+  port: 11371
+  server: 188.208.51.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2208782581
+  network: tcp
+  port: 11371
+  server: 188.208.51.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2202676480
+  network: raw
+  port: 11371
+  server: 173.232.201.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2182283904
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2181578530
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2198673602
+  network: raw
+  port: 1270
+  server: 173.232.201.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2186979464
+  network: tcp
+  port: 11371
+  server: 173.232.201.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vless-2232823906
+  network: ws
+  port: 443
+  server: 104.18.8.55
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2182283907
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2186688357
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US_speednode_0170
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- name: US 🇺🇸 | @Raydikalx | 23CA37
+  server: 151.101.193.242
+  port: 443
+  type: vless
+  uuid: ba5a9aff-f007-4c36-b4d5-86c80102981c
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- name: US 🇺🇸 | @Raydikalx | A1A4EC
+  server: 151.101.65.242
+  port: 443
+  type: vless
+  uuid: e8bec62c-ba78-45e9-a216-44c1a138b88d
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: JP 🇯🇵 | @Raydikalx | 1E134E
+  server: 104.19.28.32
+  port: 443
+  type: vless
+  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  udp: true
+  tls: true
+  servername: sync.2ml.bid
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-direct
+- name: US 🇺🇸 | @Raydikalx | 31B2AE
+  server: 173.232.201.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 2FDC42
+  server: 173.232.201.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | A0A6DA
+  server: 173.232.201.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 26C684
+  server: 173.232.201.35
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | 537AD8
+  server: 173.232.201.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | FFB095
+  server: 173.232.201.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | BA922B
+  server: 45.86.50.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 562A0A
+  server: 45.86.50.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 美国867
+  server: 15.204.106.100
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ProxyRift 070
+  type: vmess
+  server: 173.232.201.8
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 091
+  type: vless
+  server: 173.232.201.52
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 299
+  type: vmess
+  server: 45.86.50.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 936
+  type: vmess
+  server: 173.232.201.24
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: ProxyRift 937
+  type: vmess
+  server: 173.232.201.33
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: ProxyRift 938
+  type: vmess
+  server: 173.232.201.35
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 939
+  type: vmess
+  server: 45.86.50.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: ProxyRift 1964
+  type: vless
+  server: 173.232.201.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2204156650
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 188.208.51.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2190868943
+  network: tcp
+  port: 1270
+  server: 173.232.201.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2183625721
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2193746960
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2199419168
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 45.86.50.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  name: vless-2211767366
+  network: tcp
+  port: 80
+  reality-opts:
+    public-key: eNKogugQcLeYNThGzdlaD07Gc1aYyxnOUBRCAy6kaxs
+    short-id: badc3dc14ab0
+  server: 15.204.73.189
+  servername: journalofbigdata.springeropen.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 46eb36a9-1ac0-4127-9c62-671c55e6f3da
+- alterId: 0
+  cipher: auto
+  name: vmess-2208468399
+  network: raw
+  port: 1270
+  server: 173.232.201.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2185584488
+  network: tcp
+  port: 11371
+  server: 173.232.201.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 63DD44
+  server: 173.232.201.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | AC3669
+  server: 45.86.50.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 358271
+  server: 45.86.50.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: CN-02
+  type: vless
+  server: 188.114.99.0
+  port: 443
+  uuid: 9983627b-bb13-483d-b789-05024496a239
+  udp: true
+  tls: true
+  servername: tjc.ensf.top
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /api/v1/tjc_payment_intent
+    headers:
+      Host: tjc.ensf.top
+- name: 美国860
+  server: 15.204.106.176
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ProxyRift 001
+  type: vmess
+  server: 45.86.50.8
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 068
+  type: vmess
+  server: 173.232.201.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1965
+  type: vless
+  server: 173.232.201.61
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1969
+  type: vless
+  server: 173.232.201.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1973
+  type: vless
+  server: 45.86.50.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1974
+  type: vless
+  server: 188.208.51.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 053
+  type: vless
+  server: 216.24.57.15
+  port: 443
+  udp: true
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
+  encryption: none
+  tls: true
+  servername: four04-rd37.onrender.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=chromefp=chrome
+    headers:
+      Host: four04-rd37.onrender.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2239293263
+  network: tcp
+  port: 11371
+  server: 173.232.201.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vless-2230567728
+  network: ws
+  port: 443
+  server: 104.17.135.4
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: vless-2239569116
+  network: ws
+  port: 443
+  server: 172.64.156.164
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🏳[www.v2nodes.com] vless- #1'
+  network: ws
+  port: 443
+  server: 104.21.46.87
+  servername: lunex.zonexbest.xyz
+  tls: true
+  type: vless
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  ws-opts:
+    headers:
+      Host: lunex.zonexbest.xyz
+    path: /Lunex
+- name: us|2abc|puddincat07@Telegram
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  type: socks5
+  username: test123
+- name: US 🇺🇸 | @Raydikalx | FCBC11
+  server: 151.101.129.242
+  port: 443
+  type: vless
+  uuid: 0259b0b9-c954-4de2-988e-a5877b2cd6e5
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: US 🇺🇸 | @Raydikalx | 9AD531
+  server: 173.232.201.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 685EC0
+  server: 45.86.50.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | 05307F
+  server: 45.86.50.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: DE-01
+  client-fingerprint: firefox
+  network: ws
+  port: 443
+  server: 185.18.250.2
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
+  ws-opts:
+    headers:
+      Host: worker3.cidayo573832.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /ZSwEHuFy9lC7zgDp
+  xudp: true
+  packet-encoding: xudp
+  servername: worker3.cidayo573832.workers.dev
+  _source: clashnode.cc
+- name: 美国1336
+  type: vless
+  network: ws
+  server: 172.217.117.24
+  port: 443
+  uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+  servername: tm-google-cloud-260151848748.europe-west3.run.app
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: ''
+  ws-opts:
+    headers:
+      Host: tm-google-cloud-260151848748.europe-west3.run.app
+    path: /
+- name: ProxyRift 009
+  type: vmess
+  server: 173.232.201.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: ProxyRift 296
+  type: vmess
+  server: 173.232.201.26
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 | DEU
+  server: openai.com
+  port: 2083
+  type: vless
+  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
+  tls: true
+  servername: mizan.testupload.ir
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /ghortangooleh
+    headers:
+      Host: mizan.testupload.ir
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2193957575
+  network: tcp
+  port: 1270
+  server: 45.86.50.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇹🇭[www.v2nodes.com] vless-TH-1...
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+- name: ProxyRift 071
+  type: vmess
+  server: 45.86.50.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1966
+  type: vless
+  server: 173.232.201.25
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: chrome
+  name: vless-2186679219
+  network: tcp
+  port: 45515
+  reality-opts:
+    public-key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
+    short-id: b8
+  server: 15.204.73.189
+  servername: google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
+- name: 美国834
+  server: 15.204.106.185
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国1308
+  type: vmess
+  network: ws
+  server: 172.64.147.239
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- name: 巴西23
+  type: vmess
+  network: ws
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- name: ProxyRift 069
+  type: vmess
+  server: 173.232.201.62
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2181578568
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.201.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: ProxyRift 1968
+  type: vless
+  server: 188.208.51.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- alterId: 0
+  cipher: auto
+  name: vmess-2217766547
+  network: tcp
+  port: 11371
+  server: 173.232.201.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: DE 🇩🇪 | @Raydikalx | 536206
+  server: 188.114.97.6
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 美国847
+  server: 15.204.108.134
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ProxyRift 1671
+  type: vless
+  server: aws27-a0b2.ir-learn.com
+  port: 443
+  udp: true
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  encryption: none
+  tls: true
+  servername: aws27-a0b2.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+- name: ProxyRift 315
+  type: vmess
+  server: 188.208.51.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2179475685
+  network: tcp
+  port: 1270
+  server: 188.208.51.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ProxyRift 308
+  type: vmess
+  server: 188.208.51.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 324
+  type: vmess
+  server: 188.208.51.8
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2042701137
+  network: tcp
+  port: 18000
+  server: 84.17.41.2
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: US 🇺🇸 | @Raydikalx | 94BA12
+  server: 84.17.41.2
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  servername: 84.17.41.2
+  network: tcp
+- name: ProxyRift 326
+  type: vmess
+  server: 15.204.108.134
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 840
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  servername: bj1aa2zyjxyamyuk.v.3dns.vip
+- name: 🇺🇸US_6|2.9MB/s
+  port: 443
+  server: 104.168.83.114
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: SG 🇸🇬 | @Raydikalx | 3BA796
+  server: 188.114.99.137
+  port: 8443
+  type: vless
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 美国1236
+  server: 193.42.38.158
+  port: 443
+  type: vless
+  uuid: 224e5387-a8b9-43e1-b3ae-eef73fe1945c
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: 9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs
+    short-id: 2bbf564be527e2ca
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2190421561
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 188.208.51.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: ProxyRift 309
+  type: vmess
+  server: 173.232.201.60
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 298
+  type: vmess
+  server: 188.208.51.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1407
+  type: http
+  server: 16.146.109.84
+  port: 9191
+- name: vless-2230567736
+  network: ws
+  port: 443
+  server: www.npmjs.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: US 🇺🇸 | @Raydikalx | B766B7
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  type: vless
+  uuid: 93394fb6-1fde-414c-ae34-254985a79ae5
+  udp: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+- name: ProxyRift 004
+  type: vless
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  udp: true
+  uuid: 1f74df28-f4c8-44ad-8a14-f10d003a05cc
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- name: US 🇺🇸 | @Raydikalx | 221936
+  server: piracy-android.video-streams.org
+  port: 443
+  type: vless
+  uuid: b2aa6d03-4d3e-478d-98aa-2447f09d4cb1
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: ridding-dreary.video-streams.org
+  servername: ridding-dreary.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7ea310f-da3c-4d5a-9b42-4d98e5a87309
+  ws-opts:
+    headers:
+      Host: ridding-dreary.video-streams.org
+    path: /ws
+- name: US 🇺🇸 | @Raydikalx | D3C8D7
+  server: ghosts-spasm.quick-cdn.net
+  port: 443
+  type: vless
+  uuid: 409f4682-a458-4671-8805-40dfc6978336
+  udp: true
+  tls: true
+  servername: ghosts-spasm.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- name: vless-2230567733
+  network: ws
+  port: 443
+  server: www.shopify.com
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: US 🇺🇸 | @Raydikalx | A475D6
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  type: vless
+  uuid: 316f013e-4cf9-4a02-8415-73c22932594a
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: US 🇺🇸 | @Raydikalx | 28053B
+  server: minimize-evenness.cdn-content.com
+  port: 443
+  type: vless
+  uuid: e836302b-2ab2-4286-b584-c1dcf2c2e6a0
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: US 🇺🇸 | @Raydikalx | 20D87E
+  server: grimness-backlogs.cdn-content.com
+  port: 443
+  type: vless
+  uuid: 8fa74247-8816-4caf-b2c8-0dadff14ee3c
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: US 🇺🇸 | @Raydikalx | E8F3EA
+  server: bounded-crammed.video-streams.org
+  port: 443
+  type: vless
+  uuid: eb199167-16d6-45d0-aadb-314cab5a4e72
+  udp: true
+  tls: true
+  servername: bounded-crammed.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: bounded-crammed.video-streams.org
+- name: ProxyRift 1472
+  type: http
+  server: 18.144.86.139
+  port: 40379
+- name: ProxyRift 1473
+  type: http
+  server: 18.144.86.139
+  port: 5280
+- name: ProxyRift 1691
+  type: http
+  server: 18.144.86.139
+  port: 8080
+- name: ProxyRift 1471
+  type: http
+  server: 18.144.86.139
+  port: 54493
+- name: US_speednode_0279
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: 德国194
+  server: 178.248.232.105
+  port: 55443
+  type: vless
+  uuid: 6be6333c-476d-4eca-bc1b-50f17d80b7c6
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: rutube.ru
+  reality-opts:
+    public-key: UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo
+    short-id: 228c1a2e913d1f05
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: US 🇺🇸 | @Raydikalx | 36C802
+  server: 151.101.41.242
+  port: 443
+  type: vless
+  uuid: 11e6c528-434f-4b15-83b3-40a46237ea13
+  udp: true
+  tls: true
+  servername: ghosts-spasm.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+- name: US 🇺🇸 | @Raydikalx | 206CAA
+  server: 104.168.13.51
+  port: 443
+  type: vless
+  uuid: 91dba296-5033-4204-885f-74ca707924f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  reality-opts:
+    public-key: 1oRlWXtd4iw5SQAY2ql8AL3Yr-qnlNQXUXUDTTyZpVw
+    short-id: bb4e051376b08276
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: ProxyRift 1415
+  type: socks5
+  server: 138.68.60.8
+  port: 1080
+  udp: true
+- name: US_speednode_0277
+  port: 443
+  server: 137.175.22.52
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 智利4
+  server: api24-normal-alisg.tiktokv.com
+  port: 8443
+  type: vless
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  udp: true
+  tls: true
+  servername: hktk.210z.dev
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /tiktok
+    host: hktk.210z.dev
+    mode: auto
+- name: ProxyRift 1639
+  type: http
+  server: 16.174.124.173
+  port: 22898
+- name: 美国579
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  type: socks5
+  username: uqywawrz
+- name: US 🇺🇸 | @Raydikalx | 4E8BD9
+  server: fearfully-tilt.cdn-content.com
+  port: 443
+  type: vless
+  uuid: 3aea3e88-351d-407c-8166-c3522c543521
+  udp: true
+  tls: true
+  servername: fearfully-tilt.cdn-content.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fearfully-tilt.cdn-content.com
+- name: US 🇺🇸 | @Raydikalx | 504397
+  server: 149.28.205.254
+  port: 22639
+  type: vless
+  uuid: fab90bbc-2df3-46b0-8158-9ac95e42e1dc
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.paypal.com
+  reality-opts:
+    public-key: i8Sv_DqNG1uggYNsarul2AzC2SCgjAVlbgd-oppLMXM
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: ProxyRift 1636
+  type: http
+  server: 16.174.124.173
+  port: 8088
+- name: ProxyRift 1637
+  type: http
+  server: 16.174.124.173
+  port: 8562
+- name: ProxyRift 1638
+  type: http
+  server: 16.174.124.173
+  port: 43420
+- name: ProxyRift 1640
+  type: http
+  server: 16.174.124.173
+  port: 21397
+- name: ProxyRift 1572
+  type: http
+  server: 40.177.104.199
+  port: 3000
+- name: 美国1189
+  server: 107.172.16.124
+  port: 14770
+  type: vless
+  uuid: dfe40dc0-6730-4448-b9fe-09298e744a3d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: cofLwnLKhRS35_NCV2oBKABW506_z-GE2bCP8Xl4azY
+    short-id: e4
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: ProxyRift 1590
+  type: http
+  server: 40.177.104.199
+  port: 8026
+- name: ProxyRift 1591
+  type: http
+  server: 40.177.104.199
+  port: 10961
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2181350969
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.204.92.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2176747117
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.116.34.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2174518167
+  network: tcp
+  port: 1270
+  server: 185.204.92.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2181382704
+  network: tcp
+  port: 11371
+  server: 176.116.34.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2229045739
+  network: tcp
+  port: 1270
+  server: 185.122.130.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-2170321882
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.34.18
+  type: ss
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 88FEAE
+  server: 139.64.165.116
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 2768A6
+  server: 76.9.109.24
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: ProxyRift 1187
+  type: vless
+  server: 185.116.173.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1916
+  type: vless
+  server: 76.9.109.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1932
+  type: vless
+  server: 76.9.109.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- alterId: 0
+  cipher: auto
+  name: vmess-2206892218
+  network: tcp
+  port: 11371
+  server: 185.122.130.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-2186688378
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2175252713
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.54
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174233262
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.18
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2212125345
+  network: tcp
+  port: 1270
+  server: 76.9.109.8
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2184409449
+  network: tcp
+  port: 1270
+  server: 76.9.109.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2207069628
+  network: tcp
+  port: 1270
+  server: 185.215.133.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2213510980
+  network: tcp
+  port: 1270
+  server: 76.9.109.80
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2195657084
+  network: tcp
+  port: 1270
+  server: 76.9.109.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2214043762
+  network: tcp
+  port: 1270
+  server: 76.9.109.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧GB_57_1@56
+  server: 185.122.130.9
+  type: ss
+  country: 🇬🇧GB
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇺🇸US_320_1@319
+  server: 76.9.109.81
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇺🇸US_321_1@320
+  server: 76.9.109.72
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇺🇸US_368_1@367
+  server: 66.163.114.106
+  type: trojan
+  country: 🇺🇸US
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_555 ⇽中转_2@554
+  server: 76.9.109.69
+  type: vmess
+  country: 🇺🇸US
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -2485,171 +2830,19 @@ proxies:
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 US-63 | trojan | 7ms
-  server: 160.79.105.133
-  port: 8443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epccc.ambercc.filegear-sg.me
-- name: ProxyRift 977
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: JP 🇯🇵 | @Raydikalx | D467EB
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇺🇸 US-13 | vless | 6ms
-  server: 72.167.25.253
-  port: 2096
-  udp: true
-  type: vless
-  network: ws
-  uuid: f61a4285-7264-4d07-9408-7b9ba1922c26
-  tls: true
-  servername: gaosir.unfeeling.sbs
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Telegram
-    headers:
-      Host: gaosir.unfeeling.sbs
-- alterId: 0
-  cipher: auto
-  name: vmess-2211757174
-  network: tcp
-  port: 1270
-  server: 173.232.182.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: US 🇺🇸 | @Raydikalx | D7C3DE
+  server: 185.215.133.6
+  port: 11371
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 US-55 | vless | 7ms
-  server: 63.141.128.22
-  port: 443
-  udp: true
-  type: vless
-  network: ws
-  uuid: b8b01773-36b1-4b49-9bd0-6249f52345b4
-  tls: true
-  servername: MiSty-tooth-78cA.FoboGAH414-e7B.WoRKERs.DEv
-  ws-opts:
-    path: /eyJqdW5rIjoiTkNUaFg0ZnJNUjhhcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: MiSty-tooth-78cA.FoboGAH414-e7B.WoRKERs.DEv
-- name: ProxyRift 657
-  type: vmess
-  server: 173.232.182.161
-  port: 1270
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
+  udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ProxyRift 973
-  type: vless
-  server: 173.232.182.61
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 1744
-  type: vless
-  server: 173.232.182.25
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇺🇸 US-03 | vless | 6ms
-  server: 192.0.54.181
-  port: 443
-  udp: true
-  type: vless
   network: tcp
-  uuid: V2XNET
-  tls: true
-  servername: 192.0.54.181
-- name: 🇺🇸 US-09 | vless | 7ms
-  server: 129.6.29.253
-  port: 443
-  udp: true
-  type: vless
-  network: ws
-  uuid: 41d480fd-1dcc-4766-8e01-a67e7faa5934
-  tls: true
-  servername: investors.spotify.com.cyylr.eu.cc
-  client-fingerprint: chrome
-  ws-opts:
-    path: /id-amz
-    headers:
-      Host: investors.spotify.com.cyylr.eu.cc
-- name: 🇺🇸 US-73 | trojan | 11ms
-  server: 199.68.156.69
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: dns68
-  tls: true
-  servername: trojan.putata.us.kg
-  client-fingerprint: randomized
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: trojan.putata.us.kg
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2186024701
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | EB97DE
-  server: 92.113.194.8
+- name: US 🇺🇸 | @Raydikalx | A501A2
+  server: 139.64.165.116
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -2659,56 +2852,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- name: 🇺🇸 US-04 | vless | 6ms
-  server: 63.141.128.45
-  port: 443
-  udp: true
-  type: vless
-  network: ws
-  uuid: aaaaaabb-4ddd-4eee-9fff-ffffffffffff
-  tls: true
-  servername: afrcloud5.c01.kr
-  skip-cert-verify: true
-  ws-opts:
-    path: /188.240.213.98:8443
-    headers:
-      Host: afrcloud5.c01.kr
-- name: 🇺🇸 US-39 | trojan | 5ms
-  server: 135.84.64.36
-  port: 2083
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epccf.ambercc.filegear-sg.me
-- name: ProxyRift 120
-  type: vmess
-  server: 173.232.182.44
+- name: US 🇺🇸 | @Raydikalx | 84CFA9
+  server: 139.64.165.125
   port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2178649239
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | B6247C
-  server: 92.113.194.15
-  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2717,75 +2863,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- name: US 🇺🇸 | @Raydikalx | 157557
-  server: 172.67.190.164
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: DE-01
-  type: vless
-  server: 185.18.250.2
-  port: 443
-  uuid: af51de25-32ab-49d1-b3b1-8e22ae93b2a2
-  tls: true
-  servername: worker3.yeliko7287.workers.dev
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /6q9UJmS2CckAEFb1
-    headers:
-      Host: worker3.yeliko7287.workers.dev
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2201978617
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 92.113.194.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: ProxyRift 980
-  type: vless
-  server: 92.113.194.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 125
-  type: vmess
-  server: 173.232.182.78
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: firefox
-- name: US 🇺🇸 | @Raydikalx | 993676
-  server: 173.249.164.33
-  port: 11371
+- name: US 🇺🇸 | @Raydikalx | 833B95
+  server: 139.64.164.118
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2794,157 +2874,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- name: US 🇺🇸 | @Raydikalx | B4F2F3
-  server: 173.249.164.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178648913
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.183.110
-  type: ss
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 8F4457
-  server: 173.249.164.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 1773
-  type: vless
-  server: 173.249.164.52
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 132
-  type: vmess
-  server: 173.249.164.33
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2179945365
-  network: tcp
-  port: 11371
-  server: 173.249.164.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyRift 1772
-  type: vless
-  server: 173.249.164.16
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2212935334
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | 05E10F
-  server: 173.249.164.43
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- name: ProxyRift 1771
-  type: vless
-  server: 173.249.164.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2184222005
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: ProxyRift 596
-  type: vmess
-  server: 173.232.182.132
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1770
-  type: vless
-  server: 173.249.164.34
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US 🇺🇸 | @Raydikalx | E76D57
-  server: 173.249.164.42
-  port: 11371
+- name: US 🇺🇸 | @Raydikalx | 4DE3F5
+  server: 139.64.165.6
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2953,331 +2885,500 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   network: tcp
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2184084475
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸 US-32 | trojan | 6ms
-  server: 209.94.90.64
-  port: 443
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epccu.ambercc.filegear-sg.me
-- name: 🇺🇸 US-70 | trojan | 6ms
-  server: 198.62.62.4
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: '12345678'
-  tls: true
-  servername: 7bdfb97a.ikl.pages.dev
-  ws-opts:
-    path: /7bdfb97a.ikl.pages.dev
-    headers:
-      Host: 7bdfb97a.ikl.pages.dev
-- alterId: 0
+- name: US 🇺🇸 | @Raydikalx | 8B9B27
+  server: 139.64.165.146
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
   cipher: auto
-  name: vmess-2190874934
-  network: tcp
-  port: 11371
-  server: 92.113.194.6
+  udp: true
+  tls: true
   servername: xmfhlpy.com
+  network: tcp
+- type: vmess
+  name: 美国878
+  server: 76.9.109.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
   skip-cert-verify: false
-  tls: true
+- name: ProxyRift 219
   type: vmess
+  server: 76.9.109.78
+  port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyRift 632
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 225
+  type: vmess
+  server: 76.9.109.69
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 244
+  type: vmess
+  server: 76.9.109.24
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 317
+  type: vmess
+  server: 185.204.92.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1227
   type: vless
-  server: 173.249.164.25
+  server: 176.116.34.16
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2184084455
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | D5C829
-  server: 92.113.194.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 117
-  type: vmess
-  server: 173.232.182.24
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 US-31 | trojan | 6ms
-  server: 209.208.227.79
-  port: 443
-  udp: true
-  type: trojan
-  network: ws
-  password: Aimer
-  tls: true
-  servername: epccj.ambercc.filegear-sg.me
-  ws-opts:
-    path: /?ed=2560
-- name: 🇺🇸 US-68 | trojan | 8ms
-  server: 135.84.74.254
-  port: 2083
-  udp: true
-  type: trojan
-  network: tcp
-  password: Aimer
-  tls: true
-  servername: epccf.ambercc.filegear-sg.me
-- name: US 🇺🇸 | @Raydikalx | 9CE9A0
-  server: 173.249.164.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 8D218B
-  server: 173.249.164.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | B7A256
-  server: 173.249.164.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 962344
-  server: 173.249.164.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ProxyRift 116
-  type: vmess
-  server: 92.113.194.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: US 🇺🇸 | @Raydikalx | FECDB9
-  server: 173.249.164.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: ProxyRift 133
-  type: vmess
-  server: 173.249.164.15
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alpn:
-  - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  network: ws
-  port: 443
-  server: 172.66.214.132
-  servername: xx.jimobenpao.com
-  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1929
   type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
+  server: 76.9.109.70
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1930
+  type: vless
+  server: 76.9.109.52
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1933
+  type: vless
+  server: 185.215.133.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2187714047
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.133
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2203017728
-  network: raw
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.79
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | C1E974
-  server: 173.232.182.161
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-- name: 'ProxyRift 125 #2'
-  type: vmess
-  server: 173.249.164.42
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: 'ProxyRift 123 #2'
-  type: vmess
-  server: 92.113.194.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 129
-  type: vmess
-  server: 173.249.164.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 1766
-  type: vless
-  server: 92.113.194.16
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2173348775
+  name: vless-2207879803
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 92.113.194.7
+  server: 185.122.130.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇺🇸 US-59 | vless | 6ms
-  server: 198.202.24.142
-  port: 2083
-  udp: true
-  type: vless
-  network: ws
-  uuid: a6ad7987-f17e-41fa-a752-72db9a725eb2
-  tls: true
-  servername: vipfree.dr-ping.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-- name: US 🇺🇸 | @Raydikalx | 8DD3B9
-  server: 38.180.90.30
-  port: 443
-  type: vless
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  udp: true
-  tls: true
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: www.ubuntu.com
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: 1f0edd3675488f96
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
+  name: vless-2181821092
   network: tcp
-- name: ProxyRift 672
-  type: vmess
-  server: 178.83.96.15
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.116.34.16
+  servername: cloudflare.com
   tls: true
-  servername: xmfhlpy.com
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: shadowsocks-2174233210
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2181824995
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.59.70.9
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2209687208
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2195380883
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: vmess-2171699224
+  name: vmess-2210456658
   network: tcp
   port: 11371
-  server: 178.83.96.15
+  server: 176.116.34.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2177314653
+  network: tcp
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2184803287
+  network: tcp
+  port: 11371
+  server: 185.204.92.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2205849308
+  network: tcp
+  port: 1270
+  server: 76.9.109.44
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2185584447
+  network: tcp
+  port: 11371
+  server: 76.9.109.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2207069624
+  network: tcp
+  port: 11371
+  server: 76.9.109.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2179127864
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.116.34.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2192590978
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.43
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2198262150
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸US_370_1@369
+  server: 66.163.114.166
+  type: trojan
+  country: 🇺🇸US
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_373_1@372
+  server: 66.163.114.114
+  type: trojan
+  country: 🇺🇸US
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_559 ⇽中转_2@558
+  server: 76.9.109.33
+  type: vmess
+  country: 🇺🇸US
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.116.173.9
+  type: ss
+- name: US 🇺🇸 | @Raydikalx | F56379
+  server: 139.64.165.174
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国857
+  type: vmess
+  network: tcp
+  server: 66.163.114.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ProxyRift 209
+  type: vmess
+  server: 76.9.109.80
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 236
+  type: vmess
+  server: 139.64.164.3
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 246
+  type: vmess
+  server: 76.9.109.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 301
+  type: vmess
+  server: 176.116.34.15
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 730
+  type: vmess
+  server: 185.122.130.8
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ProxyRift 1255
+  type: vless
+  server: 76.9.109.79
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ProxyRift 1980
+  type: vless
+  server: 185.204.92.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909764
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 139.64.164.90
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2199605399
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.70
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2176679015
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2207879727
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.215.133.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2171249981
+  network: tcp
+  port: 11371
+  server: 185.215.133.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2222334628
+  network: tcp
+  port: 1270
+  server: 185.215.133.17
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -3285,451 +3386,339 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: shadowsocks-2178548167
+  name: shadowsocks-2219488458
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.110.53.18
+  server: 66.163.114.244
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2233415132
-  network: tcp
-  port: 1270
-  server: 79.110.53.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909850
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 139.64.164.78
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ProxyRift 1688
-  type: vless
-  server: 79.110.53.18
-  port: 52014
+- name: 🇬🇧GB_99_1@98
+  server: 185.122.130.27
+  type: ss
+  country: 🇬🇧GB
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: US 🇺🇸 | @Raydikalx | 930A88
+  server: 76.9.109.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ProxyRift 1140
-  type: vless
-  server: 176.126.194.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: US_speednode_0245
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸 美国 03
-  type: vless
-  server: 129.146.20.52
-  port: 52709
-  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 129.146.20.52
-- name: ProxyRift 646
-  type: vmess
-  server: 185.242.5.218
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2178548760
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.110.53.18
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US_speednode_0219
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0225
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0230
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0231
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ProxyRift 045
-  type: vmess
-  server: 45.43.192.24
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: ProxyRift 553
-  type: vmess
-  server: 82.102.31.202
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 US-43 | vless | 13ms
-  - shadowsocks-2221089920
-  - 🇩🇪 DE-01 | vless | 6ms
-  - ProxyRift 1736
-  - 🇺🇸 US-36 | trojan | 6ms
-  - ProxyRift 1136
-  - US 🇺🇸 | @Raydikalx | D96437
-  - 🇺🇸 US-17 | vless | 6ms
-  - vless-2190421544
-  - vless-2232823906
-  - US 🇺🇸 | @Raydikalx | 3A1EE5
-  - CN-02
-  - vless-2182401215
-  - vmess-2181614403
-  - vless-2182401205
-  - ProxyRift 007
-  - ProxyRift 1735
-  - 🇺🇸US_591 ⇽中转_2@590
-  - US 🇺🇸 | @Raydikalx | 9D1C60
-  - shadowsocks-2207437922
-  - 🇺🇸US_627 ⇽中转_2@626
-  - DE 🇩🇪 | @Raydikalx | D662DE
-  - ProxyRift 599
-  - vmess-2199902194
-  - shadowsocks-2200069459
-  - 🇺🇸US_562 ⇽中转_2@561
-  - vless-2207631693
-  - US 🇺🇸 | @Raydikalx | 84719E
-  - ProxyRift 123
-  - vmess-2220824259
-  - ProxyRift 1079
-  - vless-2183403558
-  - vmess-2208034516
-  - '🏳[www.v2nodes.com] vless- #1'
-  - ProxyRift 588
-  - vmess-2196892305
-  - 🇺🇸US_604 ⇽中转_2@603
-  - 🇺🇸 US-47 | trojan | 6ms
-  - 🇺🇸 US-48 | trojan | 6ms
-  - ProxyRift 1060
-  - vless-2187414078
-  - vless-2230567728
-  - 🇺🇸 US-28 | trojan | 6ms
-  - 🇺🇸 US-46 | trojan | 6ms
-  - ProxyRift 622
-  - ProxyRift 658
-  - 🇺🇸US_593 ⇽中转_2@592
-  - US 🇺🇸 | @Raydikalx | F642DA
-  - ProxyRift 115
-  - vless-2201148436
-  - 🇨🇴CO_11_2@10
-  - 🇺🇸 US-51 | trojan | 6ms
-  - 🇺🇸 US-74 | vless | 6ms
-  - vless-2198262152
-  - vmess-2171698322
-  - vmess-2199628359
-  - ProxyRift 1031
-  - shadowsocks-2172055606
-  - vless-2185170896
-  - ProxyRift 567
-  - vmess-2202676490
-  - vmess-2194973277
-  - 🇺🇸US_563 ⇽中转_2@562
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇺🇸US_583 ⇽中转_2@582
-  - 🇺🇸US_610 ⇽中转_2@609
-  - 🇺🇸US_639 ⇽中转_2@638
-  - US 🇺🇸 | @Raydikalx | 513E98
-  - ProxyRift 111
-  - ProxyRift 1021
-  - vless-2184079228
-  - US 🇺🇸 | @Raydikalx | 505053
-  - US 🇺🇸 | @Raydikalx | C4B6C9
-  - US 🇺🇸 | @Raydikalx | A38D49
-  - 🇺🇸 US-40 | vless | 8ms
-  - 🇺🇸 US-53 | trojan | 6ms
-  - vless-2183557988
-  - US_speednode_0191
-  - 🇺🇸 US-20 | vless | 6ms
-  - 🇺🇸 US-60 | vless | 6ms
-  - ProxyRift 109
-  - vmess-2194603054
-  - 🇺🇸US_615 ⇽中转_2@614
-  - 🇸🇬[www.v2nodes.com] vless-SG-7...
-  - 🇩🇪DE_8|1.6MB/s|K001-260618
-  - US 🇺🇸 | @Raydikalx | 028A48
-  - 🇺🇸 US-54 | trojan | 6ms
-  - ProxyRift 099
-  - ProxyRift 105
-  - ProxyRift 1062
-  - ProxyRift 101
-  - ProxyRift 131
-  - vless-2212422775
-  - vmess-2205462811
-  - vmess-2189841637
-  - vmess-2194973250
-  - shadowsocks-2170854277
+  - ProxyRift 1408
+  - ProxyRift 1579
+  - ProxyRift 1600
+  - ProxyRift 1686
+  - ProxyRift 1578
+  - US 🇺🇸 | @Raydikalx | 879454
+  - vless-2216410071
+  - ProxyRift 1409
+  - 🇺🇸 美国 | USA 7
+  - vless-2217153224
+  - vless-2220694129
+  - ProxyRift 1211
+  - vless-2225901627
+  - 美国845
+  - ProxyRift 320
+  - vmess-2224993594
+  - vmess-2227838233
   - vless-2245574752
-  - 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - US 🇺🇸 | @Raydikalx | EC49ED
-  - 🇺🇸 US-50 | trojan | 6ms
-  - vmess-2205946195
-  - vmess-2200903985
-  - vmess-2227339970
-  - '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  - US_speednode_0179
-  - US 🇺🇸 | @Raydikalx | 09E5A3
-  - 🇺🇸 US-05 | vless | 6ms
-  - 🇺🇸 US-14 | vless | 6ms
-  - ProxyRift 034
-  - ProxyRift 1746
-  - vmess-2183720988
-  - vless-2183387186
-  - vless-2181578557
-  - vless-2183388560
-  - 🇺🇸US_622 ⇽中转_2@621
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  - DE 🇩🇪 | @Raydikalx | CB7DAC
-  - US 🇺🇸 | @Raydikalx | 1C1A62
-  - 🇺🇸 US-34 | trojan | 6ms
-  - 🇺🇸 US-52 | trojan | 6ms
-  - ProxyRift 1747
-  - vless-2230567719
-  - 🇩🇪DE_7|3.6MB/s
-  - 🇺🇸 US-41 | trojan | 7ms
-  - US 🇺🇸 | @Raydikalx | 0DA704
-  - ProxyRift 1553
-  - vless-2183620471
-  - vless-2198262146
-  - 🇺🇸 US-27 | trojan | 6ms
-  - US-30
-  - 'ProxyRift 101 #2'
-  - ProxyRift 558
-  - vmess-2203622482
-  - 🇺🇸 US-61 | vless | 6ms
-  - 🇺🇸 US-18 | vless | 6ms
-  - 🇺🇸 US-19 | vless | 6ms
-  - 🇺🇸 US-33 | trojan | 6ms
-  - 🇺🇸 US-49 | trojan | 6ms
-  - vless-2188811115
-  - vmess-2182429450
-  - vless-2239569116
-  - shadowsocks-2178649052
-  - SG 🇸🇬 | @Raydikalx | EB7A30
-  - 🇺🇸 US-44 | trojan | 6ms
-  - CN-01
-  - ProxyRift 634
-  - shadowsocks-2208015672
-  - shadowsocks-2174909849
-  - vmess-2184409433
-  - US 🇺🇸 | @Raydikalx | 434118
-  - US 🇺🇸 | @Raydikalx | E46FCF
-  - 🇺🇸 US-30 | trojan | 6ms
-  - ProxyRift 108
-  - ProxyRift 557
-  - vless-2198004151
-  - 🇺🇸US_544_2@543
-  - 🇺🇸 US-42 | trojan | 7ms
-  - vmess-2196892281
-  - shadowsocks-2174909779
-  - 🇺🇸 US-37 | vless | 8ms
-  - ProxyRift 113
-  - US 🇺🇸 | @Raydikalx | B14B38
-  - ProxyRift 866
-  - ProxyRift 948
-  - vless-2237389088
-  - vless-2181369953
-  - 🇺🇸US_28|1.1MB/s|R002-260618
-  - US 🇺🇸 | @Raydikalx | 982629
-  - ProxyRift 106
-  - vless-2186803448
-  - 🇺🇸US_621 ⇽中转_2@620
-  - US 🇺🇸 | @Raydikalx | AFB3C9
-  - US 🇺🇸 | @Raydikalx | E4BC7C
-  - 🇺🇸 US-08 | vless | 7ms
-  - 🇺🇸 US-26 | trojan | 6ms
-  - 🇺🇸 US-29 | trojan | 6ms
-  - '[US] FV-01 static #2'
-  - ProxyRift 561
-  - 'ProxyRift 109 #2'
-  - vmess-2192400591
-  - vmess-2208518809
-  - vmess-2197800910
-  - vmess-2183283529
-  - US 🇺🇸 | @Raydikalx | C84AB5
-  - vmess-2181972850
-  - 🇸🇬[www.v2nodes.com] vless-SG-3...
-  - US 🇺🇸 | @Raydikalx | F26EF1
-  - ProxyRift 600
-  - ProxyRift 889
-  - 🇺🇸US_611 ⇽中转_2@610
-  - DE 🇩🇪 | @Raydikalx | 0B657D
-  - ProxyRift 597
-  - ProxyRift 602
-  - shadowsocks-2208264285
-  - vless-2185151851
-  - US 🇺🇸 | @Raydikalx | 1911D6
-  - 🇺🇸 US-15 | vless | 6ms
-  - 🇺🇸 US-16 | vless | 6ms
-  - ProxyRift 023
-  - 🇺🇸US_658 ⇽中转_2@657
-  - US_speednode_0170
-  - US 🇺🇸 | @Raydikalx | 304E82
-  - 🇺🇸 US-35 | trojan | 6ms
-  - 🇺🇸 US-62 | trojan | 7ms
-  - vmess-2211773151
-  - US 🇺🇸 | @Raydikalx | F8168E
-  - 🇩🇪 DE-02 | vless | 6ms
-  - 🇺🇸 US-45 | trojan | 6ms
-  - ProxyRift 018
-  - ProxyRift 110
-  - vless-2182420431
-  - shadowsocks-2205942985
+  - 🇺🇸US_539_2@538
+  - 🇺🇸US_574 ⇽中转_2@573
+  - US 🇺🇸 | @Raydikalx | 9494E3
+  - 美国1097
+  - shadowsocks-2217880062
+  - vless-2217153219
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - US 🇺🇸 | @Raydikalx | 39BCBB
+  - ProxyRift 319
+  - vless-1853341506
+  - vmess-2217453053
+  - 🇨🇴CO_13_2@12
+  - 🇺🇸US_653 ⇽中转_2@652
+  - 美国854
+  - ProxyRift 013
+  - ProxyRift 822
+  - ProxyRift 1215
+  - ProxyRift 1990
+  - ProxyRift 1998
+  - vless-2235847935
+  - vmess-2217453055
+  - vmess-2217453013
   - vless-2243735688
   - vless-2170057666
-  - vless-2225901627
-  - 🇺🇸US_595 ⇽中转_2@594
-  - 🇺🇸 US-63 | trojan | 7ms
-  - ProxyRift 977
-  - JP 🇯🇵 | @Raydikalx | D467EB
-  - 🇺🇸 US-13 | vless | 6ms
-  - vmess-2211757174
-  - 🇺🇸 US-55 | vless | 7ms
-  - ProxyRift 657
-  - ProxyRift 973
-  - ProxyRift 1744
-  - 🇺🇸 US-03 | vless | 6ms
-  - 🇺🇸 US-09 | vless | 7ms
-  - 🇺🇸 US-73 | trojan | 11ms
-  - vless-2186024701
-  - US 🇺🇸 | @Raydikalx | EB97DE
-  - 🇺🇸 US-04 | vless | 6ms
-  - 🇺🇸 US-39 | trojan | 5ms
-  - ProxyRift 120
-  - vless-2178649239
-  - US 🇺🇸 | @Raydikalx | B6247C
-  - US 🇺🇸 | @Raydikalx | 157557
+  - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+  - DE 🇩🇪 | @Raydikalx | CB7DAC
+  - JP 🇯🇵 | @Raydikalx | 945699
+  - DE 🇩🇪 | @Raydikalx | 02CC50
+  - US 🇺🇸 | @Raydikalx | B5E24A
+  - US 🇺🇸 | @Raydikalx | 09CFBA
+  - JP 🇯🇵 | @Raydikalx | 6A4052
+  - JP 🇯🇵 | @Raydikalx | A957A8
+  - US 🇺🇸 | @Raydikalx | C40235
+  - 巴西2
+  - 美国1246
+  - ProxyRift 825
+  - ProxyRift 1996
+  - vless-2215356613
+  - vless-2230567719
+  - ProxyPool | 🇺🇸 美国 | USA 9
+  - SG 🇸🇬 | @Raydikalx | 81BEEC
+  - JP 🇯🇵 | @Raydikalx | 9885E3
+  - ProxyRift 816
+  - ProxyRift 823
+  - ProxyRift 1985
+  - ProxyRift 1988
+  - 🇺🇸US_544 ⇽中转_2@543
+  - US_speednode_0179
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 20
+  - CN-01
+  - 美国844
+  - 美国846
+  - ProxyRift 321
+  - ProxyRift 322
+  - ProxyRift 323
+  - ProxyRift 821
+  - vmess-2175263148
+  - vless-2212588338
+  - vmess-2211773144
+  - vmess-2193756735
+  - vless-2237389088
+  - SG 🇸🇬 | @Raydikalx | 4B3A31
+  - US 🇺🇸 | @Raydikalx | 419418
+  - US 🇺🇸 | @Raydikalx | 028A48
+  - US 🇺🇸 | @Raydikalx | C6BB00
+  - ProxyRift 327
+  - ProxyRift 1811
+  - ProxyRift 007
+  - vless-2243484547
+  - vmess-2170337378
+  - vmess-2208782581
+  - vmess-2202676480
+  - vless-2182283904
+  - vless-2181578530
+  - vmess-2198673602
+  - vmess-2186979464
+  - vless-2232823906
+  - vless-2182283907
+  - vless-2186688357
+  - US_speednode_0170
+  - 美国5|@ripaojiedian
+  - US 🇺🇸 | @Raydikalx | 23CA37
+  - US 🇺🇸 | @Raydikalx | A1A4EC
+  - JP 🇯🇵 | @Raydikalx | 1E134E
+  - US 🇺🇸 | @Raydikalx | 31B2AE
+  - US 🇺🇸 | @Raydikalx | 2FDC42
+  - US 🇺🇸 | @Raydikalx | A0A6DA
+  - US 🇺🇸 | @Raydikalx | 26C684
+  - US 🇺🇸 | @Raydikalx | 537AD8
+  - US 🇺🇸 | @Raydikalx | FFB095
+  - US 🇺🇸 | @Raydikalx | BA922B
+  - US 🇺🇸 | @Raydikalx | 562A0A
+  - 美国867
+  - ProxyRift 070
+  - ProxyRift 091
+  - ProxyRift 299
+  - ProxyRift 936
+  - ProxyRift 937
+  - ProxyRift 938
+  - ProxyRift 939
+  - ProxyRift 1964
+  - vless-2204156650
+  - vmess-2190868943
+  - vless-2183625721
+  - vless-2193746960
+  - vless-2199419168
+  - vless-2211767366
+  - vmess-2208468399
+  - vmess-2185584488
+  - US 🇺🇸 | @Raydikalx | 63DD44
+  - US 🇺🇸 | @Raydikalx | AC3669
+  - US 🇺🇸 | @Raydikalx | 358271
+  - CN-02
+  - 美国860
+  - ProxyRift 001
+  - ProxyRift 068
+  - ProxyRift 1965
+  - ProxyRift 1969
+  - ProxyRift 1973
+  - ProxyRift 1974
+  - ProxyRift 053
+  - vmess-2239293263
+  - vless-2230567728
+  - vless-2239569116
+  - '🏳[www.v2nodes.com] vless- #1'
+  - us|2abc|puddincat07@Telegram
+  - US 🇺🇸 | @Raydikalx | FCBC11
+  - US 🇺🇸 | @Raydikalx | 9AD531
+  - US 🇺🇸 | @Raydikalx | 685EC0
+  - US 🇺🇸 | @Raydikalx | 05307F
   - DE-01
-  - vless-2201978617
-  - ProxyRift 980
-  - ProxyRift 125
-  - US 🇺🇸 | @Raydikalx | 993676
-  - US 🇺🇸 | @Raydikalx | B4F2F3
-  - shadowsocks-2178648913
-  - US 🇺🇸 | @Raydikalx | 8F4457
-  - ProxyRift 1773
-  - ProxyRift 132
-  - vmess-2179945365
-  - ProxyRift 1772
-  - vless-2212935334
-  - US 🇺🇸 | @Raydikalx | 05E10F
-  - ProxyRift 1771
-  - vless-2184222005
-  - ProxyRift 596
-  - ProxyRift 1770
-  - US 🇺🇸 | @Raydikalx | E76D57
-  - vless-2184084475
-  - 🇺🇸 US-32 | trojan | 6ms
-  - 🇺🇸 US-70 | trojan | 6ms
-  - vmess-2190874934
-  - ProxyRift 632
-  - vless-2184084455
-  - US 🇺🇸 | @Raydikalx | D5C829
-  - ProxyRift 117
-  - 🇺🇸 US-31 | trojan | 6ms
-  - 🇺🇸 US-68 | trojan | 8ms
-  - US 🇺🇸 | @Raydikalx | 9CE9A0
-  - US 🇺🇸 | @Raydikalx | 8D218B
-  - US 🇺🇸 | @Raydikalx | B7A256
-  - US 🇺🇸 | @Raydikalx | 962344
-  - ProxyRift 116
-  - US 🇺🇸 | @Raydikalx | FECDB9
-  - ProxyRift 133
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - vless-2187714047
-  - vless-2203017728
-  - US 🇺🇸 | @Raydikalx | C1E974
-  - 'ProxyRift 125 #2'
-  - 'ProxyRift 123 #2'
-  - ProxyRift 129
-  - ProxyRift 1766
-  - vless-2173348775
-  - 🇺🇸 US-59 | vless | 6ms
-  - US 🇺🇸 | @Raydikalx | 8DD3B9
-  - ProxyRift 672
-  - vmess-2171699224
-  - shadowsocks-2178548167
-  - vmess-2233415132
-  - ProxyRift 1688
-  - ProxyRift 1140
-  - US_speednode_0245
-  - 🇺🇸 美国 03
-  - ProxyRift 646
-  - vless-2178548760
-  - US_speednode_0219
-  - US_speednode_0225
-  - US_speednode_0230
-  - US_speednode_0231
-  - ProxyRift 045
-  - ProxyRift 553
+  - 美国1336
+  - ProxyRift 009
+  - 🇸🇬[www.v2nodes.com] vless-SG-2...
+  - ProxyRift 296
+  - 🇩🇪 德国 | DEU
+  - vmess-2193957575
+  - 🇹🇭[www.v2nodes.com] vless-TH-1...
+  - ProxyRift 071
+  - ProxyRift 1966
+  - vless-2186679219
+  - 美国834
+  - 美国1308
+  - 巴西23
+  - ProxyRift 069
+  - vless-2181578568
+  - ProxyRift 1968
+  - vmess-2217766547
+  - DE 🇩🇪 | @Raydikalx | 536206
+  - 美国847
+  - ProxyRift 1671
+  - ProxyRift 315
+  - vmess-2179475685
+  - ProxyRift 308
+  - ProxyRift 324
+  - vmess-2042701137
+  - US 🇺🇸 | @Raydikalx | 94BA12
+  - ProxyRift 326
+  - ProxyRift 840
+  - 🇺🇸US_6|2.9MB/s
+  - SG 🇸🇬 | @Raydikalx | 3BA796
+  - 美国1236
+  - vless-2190421561
+  - ProxyRift 309
+  - ProxyRift 298
+  - ProxyRift 1407
+  - vless-2230567736
+  - US 🇺🇸 | @Raydikalx | B766B7
+  - ProxyRift 004
+  - US 🇺🇸 | @Raydikalx | 221936
+  - '🇺🇸 美国 | USA #2'
+  - US 🇺🇸 | @Raydikalx | D3C8D7
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - vless-2230567733
+  - US 🇺🇸 | @Raydikalx | A475D6
+  - US 🇺🇸 | @Raydikalx | 28053B
+  - US 🇺🇸 | @Raydikalx | 20D87E
+  - US 🇺🇸 | @Raydikalx | E8F3EA
+  - ProxyRift 1472
+  - ProxyRift 1473
+  - ProxyRift 1691
+  - ProxyRift 1471
+  - US_speednode_0279
+  - 德国194
+  - US 🇺🇸 | @Raydikalx | 36C802
+  - US 🇺🇸 | @Raydikalx | 206CAA
+  - ProxyRift 1415
+  - US_speednode_0277
+  - 智利4
+  - ProxyRift 1639
+  - 美国579
+  - US 🇺🇸 | @Raydikalx | 4E8BD9
+  - US 🇺🇸 | @Raydikalx | 504397
+  - ProxyRift 1636
+  - ProxyRift 1637
+  - ProxyRift 1638
+  - ProxyRift 1640
+  - ProxyRift 1572
+  - 美国1189
+  - ProxyRift 1590
+  - ProxyRift 1591
+  - vless-2181350969
+  - vless-2176747117
+  - vmess-2174518167
+  - vmess-2181382704
+  - vmess-2229045739
+  - shadowsocks-2170321882
+  - US 🇺🇸 | @Raydikalx | 88FEAE
+  - US 🇺🇸 | @Raydikalx | 2768A6
+  - ProxyRift 1187
+  - ProxyRift 1916
+  - ProxyRift 1932
+  - vmess-2206892218
+  - shadowsocks-2186688378
+  - shadowsocks-2175252713
+  - shadowsocks-2174233262
+  - vmess-2212125345
+  - vmess-2184409449
+  - vmess-2207069628
+  - vmess-2213510980
+  - vmess-2195657084
+  - vmess-2214043762
+  - 🇬🇧GB_57_1@56
+  - 🇺🇸US_320_1@319
+  - 🇺🇸US_321_1@320
+  - 🇺🇸US_368_1@367
+  - 🇺🇸US_555 ⇽中转_2@554
+  - US 🇺🇸 | @Raydikalx | D7C3DE
+  - US 🇺🇸 | @Raydikalx | A501A2
+  - US 🇺🇸 | @Raydikalx | 84CFA9
+  - US 🇺🇸 | @Raydikalx | 833B95
+  - US 🇺🇸 | @Raydikalx | 4DE3F5
+  - US 🇺🇸 | @Raydikalx | 8B9B27
+  - 美国878
+  - ProxyRift 219
+  - ProxyRift 225
+  - ProxyRift 244
+  - ProxyRift 317
+  - ProxyRift 1227
+  - ProxyRift 1929
+  - ProxyRift 1930
+  - ProxyRift 1933
+  - vless-2207879803
+  - vless-2181821092
+  - shadowsocks-2174233210
+  - shadowsocks-2181824995
+  - vless-2209687208
+  - vless-2195380883
+  - vmess-2210456658
+  - vmess-2177314653
+  - vmess-2184803287
+  - vmess-2205849308
+  - vmess-2185584447
+  - vmess-2207069624
+  - vless-2179127864
+  - vless-2192590978
+  - vless-2198262150
+  - 🇺🇸US_370_1@369
+  - 🇺🇸US_373_1@372
+  - 🇺🇸US_559 ⇽中转_2@558
+  - '🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  - US 🇺🇸 | @Raydikalx | F56379
+  - 美国857
+  - ProxyRift 209
+  - ProxyRift 236
+  - ProxyRift 246
+  - ProxyRift 301
+  - ProxyRift 730
+  - ProxyRift 1255
+  - ProxyRift 1980
+  - shadowsocks-2174909764
+  - vless-2199605399
+  - vless-2176679015
+  - vless-2207879727
+  - vmess-2171249981
+  - vmess-2222334628
+  - shadowsocks-2219488458
+  - shadowsocks-2174909850
+  - 🇬🇧GB_99_1@98
+  - US 🇺🇸 | @Raydikalx | 930A88
 - name: PROXY
   type: select
   proxies:
